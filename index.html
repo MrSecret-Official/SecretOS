@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- © 2026 Secret Studios. Generado por tools/gen-web.py: edita web/fuente. -->
+<meta charset="utf-8">
+<title>SecretOS, el sistema operativo que se deja cambiar</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="Sistema operativo gratuito sobre Arch Linux y KDE Plasma, con aplicaciones propias, puntos de restauración e instalación sin internet.">
+<link rel="canonical" href="https://mrsecret-official.github.io/SecretOS/">
+<link rel="alternate" hreflang="es" href="https://mrsecret-official.github.io/SecretOS/">
+<link rel="alternate" hreflang="en" href="https://mrsecret-official.github.io/SecretOS/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SecretOS">
+<meta property="og:title" content="SecretOS, el sistema operativo que se deja cambiar">
+<meta property="og:description" content="Sistema operativo gratuito sobre Arch Linux y KDE Plasma, con aplicaciones propias, puntos de restauración e instalación sin internet.">
+<meta property="og:url" content="https://mrsecret-official.github.io/SecretOS/">
+<meta property="og:image" content="https://mrsecret-official.github.io/SecretOS/portada/es/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="El escritorio de SecretOS con el Centro abierto.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icono-256.png">
+<link rel="preload" href="fuentes/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="portada/portada.css">
+<script src="portada/antes.js"></script>
+<script src="portada/portada.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera ancho">
+  <a class="marca" href="#contenido"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M21.561 6.56A11 11 0 0 0 1.167 13.91Q1.265 14.4 1.765 14.423L13.137 14.9A2.4 2.4 0 1 1 13.137 16.5L2.702 16.977Q2.202 17 2.439 17.44A11 11 0 0 0 22.833 10.09Q22.735 9.6 22.235 9.577L10.863 9.1A2.4 2.4 0 1 1 10.863 7.5L21.298 7.023Q21.798 7 21.561 6.56Z"/></svg>SecretOS</a>
+  <nav aria-label="Secciones"><a href="#aplicaciones">Aplicaciones</a><a href="#volver">Volver atrás</a><a href="#windows">Desde Windows</a><a href="#protecciones">Privacidad</a><a href="#consumo">Consumo</a><a href="#graficas">Gráficas</a><a href="#instalar">Instalar</a></nav>
+  <a class=idioma href="en/" hreflang="en" lang="en">English</a>
+  <a class="boton menor" href="#descargar">Descargar</a>
+  <details class="menu"><summary>Menú</summary><div><a href="#aplicaciones">Aplicaciones</a><a href="#volver">Volver atrás</a><a href="#windows">Desde Windows</a><a href="#protecciones">Privacidad</a><a href="#consumo">Consumo</a><a href="#graficas">Gráficas</a><a href="#instalar">Instalar</a><a href="en/" hreflang="en" lang="en">English</a></div></details>
+</header>
+
+<main id="contenido" tabindex="-1">
+<section class="inicio ancho" aria-labelledby="t-inicio">
+    <div class="inicio-texto">
+      <h1 id="t-inicio">El sistema operativo que se deja cambiar</h1>
+      <div>
+        <p>SecretOS es gratuito y está hecho sobre Arch Linux y KDE Plasma. Trae sus propias aplicaciones y se instala sin internet.</p>
+        <a class="boton" href="#descargar">Descargar SecretOS</a>
+        <p class="dato">Versión 2026.12.24, de 5,2 GB. Para PC de 64 bits con UEFI.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-escritorio">
+    <h2 class="oculto" id="t-escritorio">Un escritorio que puedes probar</h2>
+    <div class="pantalla" id="pantalla">
+      <div class="arranque" id="arranque" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="116" height="116">
+          <mask id="cerraduras" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+            <path fill="#fff" d="M0 0H24V24H0Z"/>
+            <path class="llave" d="M24 6.9 10.863 7.5A2.4 2.4 0 1 0 10.863 9.1L24 9.7Z"/>
+            <g transform="rotate(180 12 12)"><path class="llave" d="M24 6.9 10.863 7.5A2.4 2.4 0 1 0 10.863 9.1L24 9.7Z"/></g>
+          </mask>
+          <g class="disco"><circle cx="12" cy="12" r="11" fill="currentColor" mask="url(#cerraduras)"/></g>
+        </svg>
+        <p>SecretOS</p>
+      </div>
+
+      <div class="sup pieza">
+        <div class="grupo">
+          <button type="button" class="logo-menu" id="abre-menu" aria-label="Menú de SecretOS" aria-expanded="false" aria-controls="menu-inicio"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M21.561 6.56A11 11 0 0 0 1.167 13.91Q1.265 14.4 1.765 14.423L13.137 14.9A2.4 2.4 0 1 1 13.137 16.5L2.702 16.977Q2.202 17 2.439 17.44A11 11 0 0 0 22.833 10.09Q22.735 9.6 22.235 9.577L10.863 9.1A2.4 2.4 0 1 1 10.863 7.5L21.298 7.023Q21.798 7 21.561 6.56Z"/></svg></button>
+          <span id="activa">Centro</span>
+        </div>
+        <div class="grupo hora"><span id="s-fecha"></span><time id="s-hora"></time></div>
+      </div>
+
+      <div class="inicio-menu pieza" id="menu-inicio" hidden>
+        <label class="oculto" for="busca">Buscar una aplicación</label>
+        <input id="busca" type="text" placeholder="Buscar" autocomplete="off" spellcheck="false">
+        <ul id="resultados">
+          <li><button type="button" data-abre="centro"><svg viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><g transform="translate(3.8 3.8) scale(2.35)"><path class="s" fill-rule="evenodd" d="M9.4 12C9.4 13.44 10.56 14.6 12 14.6C13.44 14.6 14.6 13.44 14.6 12C14.6 10.56 13.44 9.4 12 9.4C10.56 9.4 9.4 10.56 9.4 12Z"/><path class="p" fill-rule="evenodd" d="M4.1 12C4.1 11.69 4.12 11.38 4.15 11.08L3.51 10.81Q3.11 10.65 2.81 10.34Q2.51 10.04 2.35 9.65Q2.18 9.25 2.18 8.82Q2.18 8.4 2.35 8Q2.51 7.61 2.81 7.3Q3.11 7 3.51 6.84Q3.9 6.67 4.33 6.67Q4.76 6.67 5.15 6.84L5.8 7.1C6.18 6.62 6.62 6.18 7.1 5.8L6.84 5.15Q6.67 4.76 6.67 4.33Q6.67 3.9 6.84 3.51Q7 3.11 7.3 2.81Q7.61 2.51 8 2.35Q8.4 2.18 8.82 2.18Q9.25 2.18 9.65 2.35Q10.04 2.51 10.34 2.81Q10.65 3.11 10.81 3.51L11.08 4.15C11.38 4.12 11.69 4.1 12 4.1C12.31 4.1 12.62 4.12 12.92 4.15L13.19 3.51Q13.35 3.11 13.66 2.81Q13.96 2.51 14.35 2.35Q14.75 2.18 15.18 2.18Q15.6 2.18 16 2.35Q16.39 2.51 16.7 2.81Q17 3.11 17.16 3.51Q17.33 3.9 17.33 4.33Q17.33 4.76 17.16 5.15L16.9 5.8C17.38 6.18 17.82 6.62 18.2 7.1L18.85 6.84Q19.24 6.67 19.67 6.67Q20.1 6.67 20.49 6.84Q20.89 7 21.19 7.3Q21.49 7.61 21.65 8Q21.82 8.4 21.82 8.82Q21.82 9.25 21.65 9.65Q21.49 10.04 21.19 10.34Q20.89 10.65 20.49 10.81L19.85 11.08C19.88 11.38 19.9 11.69 19.9 12C19.9 12.31 19.88 12.62 19.85 12.92L20.49 13.19Q20.89 13.35 21.19 13.66Q21.49 13.96 21.65 14.35Q21.82 14.75 21.82 15.18Q21.82 15.6 21.65 16Q21.49 16.39 21.19 16.7Q20.89 17 20.49 17.16Q20.1 17.33 19.67 17.33Q19.24 17.33 18.85 17.16L18.2 16.9C17.82 17.38 17.38 17.82 16.9 18.2L17.16 18.85Q17.33 19.24 17.33 19.67Q17.33 20.1 17.16 20.49Q17 20.89 16.7 21.19Q16.39 21.49 16 21.65Q15.6 21.82 15.18 21.82Q14.75 21.82 14.35 21.65Q13.96 21.49 13.66 21.19Q13.35 20.89 13.19 20.49L12.92 19.85C12.62 19.88 12.31 19.9 12 19.9C11.69 19.9 11.38 19.88 11.08 19.85L10.81 20.49Q10.65 20.89 10.34 21.19Q10.04 21.49 9.65 21.65Q9.25 21.82 8.82 21.82Q8.4 21.82 8 21.65Q7.61 21.49 7.3 21.19Q7 20.89 6.84 20.49Q6.67 20.1 6.67 19.67Q6.67 19.24 6.84 18.85L7.1 18.2C6.62 17.82 6.18 17.38 5.8 16.9L5.15 17.16Q4.76 17.33 4.33 17.33Q3.9 17.33 3.51 17.16Q3.11 17 2.81 16.7Q2.51 16.39 2.35 16Q2.18 15.6 2.18 15.18Q2.18 14.75 2.35 14.35Q2.51 13.96 2.81 13.66Q3.11 13.35 3.51 13.19L4.15 12.92C4.12 12.62 4.1 12.31 4.1 12ZM7.6 12C7.6 14.43 9.57 16.4 12 16.4C14.43 16.4 16.4 14.43 16.4 12C16.4 9.57 14.43 7.6 12 7.6C9.57 7.6 7.6 9.57 7.6 12Z"/></g></svg>Centro</button></li>
+          <li><button type="button" data-abre="archivos"><svg viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><g transform="translate(3.8 3.8) scale(2.35)"><path class="s" fill-rule="evenodd" d="M4.8 3.6L8.9 3.6C9.51 3.6 10.09 3.86 10.5 4.3L11.8 5.7L19.2 5.7C20.53 5.7 21.6 6.77 21.6 8.1L21.6 9.18Q20.77 8.45 19.2 8.45L4.8 8.45Q3.23 8.45 2.4 9.18L2.4 6C2.4 4.67 3.47 3.6 4.8 3.6Z"/><path class="p" fill-rule="evenodd" d="M4.8 9.4L19.2 9.4C20.53 9.4 21.6 10.47 21.6 11.8L21.6 18C21.6 19.33 20.53 20.4 19.2 20.4L4.8 20.4C3.47 20.4 2.4 19.33 2.4 18L2.4 11.8C2.4 10.47 3.47 9.4 4.8 9.4Z"/></g></svg>Archivos</button></li>
+          <li><button type="button" data-abre="fotos"><svg viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><g transform="translate(3.8 3.8) scale(2.35)"><path class="s" fill-rule="evenodd" d="M16.6 6Q16.88 6 17.14 6.11Q17.39 6.21 17.59 6.41Q17.79 6.61 17.89 6.86Q18 7.12 18 7.4L18 14.25L15.2 14.25L15.2 8.8L9.75 8.8L9.75 6ZM5.05 8.8L3.4 8.8Q3.12 8.8 2.86 8.69Q2.61 8.59 2.41 8.39Q2.21 8.19 2.11 7.94Q2 7.68 2 7.4Q2 7.12 2.11 6.86Q2.21 6.61 2.41 6.41Q2.61 6.21 2.86 6.11Q3.12 6 3.4 6L5.05 6L5.05 8.8ZM15.2 18.95L18 18.95L18 20.6Q18 20.88 17.89 21.14Q17.79 21.39 17.59 21.59Q17.39 21.79 17.14 21.89Q16.88 22 16.6 22Q16.32 22 16.06 21.89Q15.81 21.79 15.61 21.59Q15.41 21.39 15.31 21.14Q15.2 20.88 15.2 20.6L15.2 18.95Z"/><path class="p" fill-rule="evenodd" d="M8.8 15.2L20.6 15.2Q20.88 15.2 21.14 15.31Q21.39 15.41 21.59 15.61Q21.79 15.81 21.89 16.06Q22 16.32 22 16.6Q22 16.88 21.89 17.14Q21.79 17.39 21.59 17.59Q21.39 17.79 21.14 17.89Q20.88 18 20.6 18L7.4 18Q7.12 18 6.86 17.89Q6.61 17.79 6.41 17.59Q6.21 17.39 6.11 17.14Q6 16.88 6 16.6L6 3.4Q6 3.12 6.11 2.86Q6.21 2.61 6.41 2.41Q6.61 2.21 6.86 2.11Q7.12 2 7.4 2Q7.68 2 7.94 2.11Q8.19 2.21 8.39 2.41Q8.59 2.61 8.69 2.86Q8.8 3.12 8.8 3.4L8.8 15.2Z"/></g></svg>Fotos</button></li>
+          <li><button type="button" data-abre="notas"><svg viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><g transform="translate(3.8 3.8) scale(2.35)"><path class="s" fill-rule="evenodd" d="M16.14 15.74L16.13 15.74Q15.89 15.99 15.57 16.12Q15.25 16.25 14.9 16.25Q14.87 16.25 14.83 16.25L12.54 17.14C12.35 17.21 12.14 17.17 12 17.03C11.86 16.89 11.82 16.68 11.89 16.49L13.19 14.11Q13.23 13.97 13.28 13.83Q13.41 13.51 13.65 13.27L13.66 13.26L13.66 13.26L17.19 9.73L19.67 12.21ZM17.83 9.09L18.76 8.16Q19.01 7.92 19.33 7.78Q19.65 7.65 20 7.65Q20.35 7.65 20.67 7.78Q20.99 7.92 21.24 8.16Q21.48 8.41 21.62 8.73Q21.75 9.05 21.75 9.4Q21.75 9.75 21.62 10.07Q21.48 10.39 21.24 10.64L20.31 11.57L17.83 9.09Z"/><path class="p" fill-rule="evenodd" d="M6.2 2.6L15.2 2.6C16.75 2.6 18 3.85 18 5.4L18 7.44L17.09 8.35Q16.91 8.53 16.84 8.74Q16.63 8.81 16.45 8.99L13.01 12.43Q12.91 12.51 12.83 12.61Q12.5 12.97 12.31 13.43Q12.25 13.57 12.21 13.72L10.97 15.99Q10.94 16.04 10.92 16.1Q10.54 17.05 11.26 17.77Q11.98 18.49 12.92 18.12L15.03 17.3Q15.52 17.27 15.97 17.09Q16.48 16.88 16.87 16.49L16.88 16.48L16.88 16.48L18 15.36L18 18.6C18 20.15 16.75 21.4 15.2 21.4L6.2 21.4C4.65 21.4 3.4 20.15 3.4 18.6L3.4 5.4C3.4 3.85 4.65 2.6 6.2 2.6ZM14.4 6.75L7 6.75Q6.65 6.75 6.4 7Q6.15 7.25 6.15 7.6Q6.15 7.95 6.4 8.2Q6.65 8.45 7 8.45L14.4 8.45Q14.75 8.45 15 8.2Q15.25 7.95 15.25 7.6Q15.25 7.25 15 7Q14.75 6.75 14.4 6.75ZM11.6 10.55L7 10.55Q6.65 10.55 6.4 10.8Q6.15 11.05 6.15 11.4Q6.15 11.75 6.4 12Q6.65 12.25 7 12.25L11.6 12.25Q11.95 12.25 12.2 12Q12.45 11.75 12.45 11.4Q12.45 11.05 12.2 10.8Q11.95 10.55 11.6 10.55ZM9.6 14.35L7 14.35Q6.65 14.35 6.4 14.6Q6.15 14.85 6.15 15.2Q6.15 15.55 6.4 15.8Q6.65 16.05 7 16.05L9.6 16.05Q9.95 16.05 10.2 15.8Q10.45 15.55 10.45 15.2Q10.45 14.85 10.2 14.6Q9.95 14.35 9.6 14.35Z"/></g></svg>Notas</button></li>
+          <li><button type="button" data-abre="calculadora"><svg viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><g transform="translate(3.8 3.8) scale(2.35)"><path class="s" fill-rule="evenodd" d="M8.9 6L15.1 6C15.49 6 15.8 6.31 15.8 6.7L15.8 7.9C15.8 8.29 15.49 8.6 15.1 8.6L8.9 8.6C8.51 8.6 8.2 8.29 8.2 7.9L8.2 6.7C8.2 6.31 8.51 6 8.9 6Z"/><path class="p" fill-rule="evenodd" d="M7.6 2.4L16.4 2.4C18.06 2.4 19.4 3.74 19.4 5.4L19.4 18.6C19.4 20.26 18.06 21.6 16.4 21.6L7.6 21.6C5.94 21.6 4.6 20.26 4.6 18.6L4.6 5.4C4.6 3.74 5.94 2.4 7.6 2.4ZM8.6 5.1C7.88 5.1 7.3 5.68 7.3 6.4L7.3 8.2C7.3 8.92 7.88 9.5 8.6 9.5L15.4 9.5C16.12 9.5 16.7 8.92 16.7 8.2L16.7 6.4C16.7 5.68 16.12 5.1 15.4 5.1ZM15.4 16L12 16Q11.54 16 11.22 16.32Q10.9 16.64 10.9 17.1Q10.9 17.56 11.22 17.88Q11.54 18.2 12 18.2L15.4 18.2Q15.86 18.2 16.18 17.88Q16.5 17.56 16.5 17.1Q16.5 16.64 16.18 16.32Q15.86 16 15.4 16ZM7.5 17.1C7.5 17.71 7.99 18.2 8.6 18.2C9.21 18.2 9.7 17.71 9.7 17.1C9.7 16.49 9.21 16 8.6 16C7.99 16 7.5 16.49 7.5 17.1ZM10.9 13C10.9 13.61 11.39 14.1 12 14.1C12.61 14.1 13.1 13.61 13.1 13C13.1 12.39 12.61 11.9 12 11.9C11.39 11.9 10.9 12.39 10.9 13ZM7.5 13C7.5 13.61 7.99 14.1 8.6 14.1C9.21 14.1 9.7 13.61 9.7 13C9.7 12.39 9.21 11.9 8.6 11.9C7.99 11.9 7.5 12.39 7.5 13ZM14.3 13C14.3 13.61 14.79 14.1 15.4 14.1C16.01 14.1 16.5 13.61 16.5 13C16.5 12.39 16.01 11.9 15.4 11.9C14.79 11.9 14.3 12.39 14.3 13Z"/></g></svg>Calculadora</button></li>
+          <li class="nada" id="nada" hidden>Aquí no hay ninguna con ese nombre</li>
+        </ul>
+        <div class="abajo"><button type="button" class="secundario" id="reiniciar">Reiniciar</button></div>
+      </div>
+
+      <div class="widgets izq" aria-hidden="true">
+        <div class="widget pieza">
+          <h3>Hora local</h3>
+          <time id="w-hora"></time>
+          <dl class="ciudades">
+            <div><dt>Buenos Aires</dt><dd data-zona="America/Argentina/Buenos_Aires"></dd></div>
+            <div><dt>Nueva York</dt><dd data-zona="America/New_York"></dd></div>
+            <div><dt>Londres</dt><dd data-zona="Europe/London"></dd></div>
+            <div><dt>Tokio</dt><dd data-zona="Asia/Tokyo"></dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="widgets der" aria-hidden="true">
+        <div class="widget pieza"><p id="w-saludo"></p><p id="w-dia"></p></div>
+        <div class="widget pieza"><table class="mes" id="mes"></table></div>
+      </div>
+
+      <section class="v v-centro primera" id="v-centro" aria-label="Centro" tabindex="-1">
+        <div class="cab"><span>Centro</span><div class="botones"><button type="button" class="minimizar" aria-label="Minimizar: Centro"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9"/></svg></i></button><button type="button" class="agrandar" aria-label="Agrandar o restaurar: Centro"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5h9v9h-9z"/></svg></i></button><button type="button" class="cerrar" aria-label="Cerrar: Centro"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></i></button></div></div>
+        <div class="centro">
+          <h3>Apariencia</h3>
+          <p>Lo que elijas aquí cambia también esta página.</p>
+          <fieldset class="ajuste"><legend>Modo</legend>
+            <div class="segmentos">
+              <label><input type="radio" name="modo" value="oscuro" checked><span data-t="Oscuro">Oscuro</span></label>
+              <label><input type="radio" name="modo" value="claro"><span data-t="Claro">Claro</span></label>
+            </div></fieldset>
+          <fieldset class="ajuste"><legend>Color de énfasis: <span id="n-enfasis">Sin color</span></legend>
+            <div class="muestras"><label title="Sin color"><input type="radio" name="enfasis" value="" aria-label="Sin color" checked><span></span></label><label title="Azul"><input type="radio" name="enfasis" value="#2f6fde" aria-label="Azul"><span></span></label><label title="Verde azulado"><input type="radio" name="enfasis" value="#0f8a8d" aria-label="Verde azulado"><span></span></label><label title="Verde"><input type="radio" name="enfasis" value="#3d8b4f" aria-label="Verde"><span></span></label><label title="Amarillo"><input type="radio" name="enfasis" value="#c99a1e" aria-label="Amarillo"><span></span></label><label title="Naranja"><input type="radio" name="enfasis" value="#d9722b" aria-label="Naranja"><span></span></label><label title="Rojo"><input type="radio" name="enfasis" value="#d64545" aria-label="Rojo"><span></span></label><label title="Rosa"><input type="radio" name="enfasis" value="#cf5289" aria-label="Rosa"><span></span></label><label title="Violeta"><input type="radio" name="enfasis" value="#7b5bd6" aria-label="Violeta"><span></span></label><label title="Gris azulado"><input type="radio" name="enfasis" value="#5f7488" aria-label="Gris azulado"><span></span></label></div></fieldset>
+          <fieldset class="ajuste"><legend>Barra</legend>
+            <div class="segmentos">
+              <label><input type="radio" name="barra" value="alargada" checked><span data-t="Alargada">Alargada</span></label>
+              <label><input type="radio" name="barra" value="capsulas"><span data-t="En cápsulas">En cápsulas</span></label>
+              <label><input type="radio" name="barra" value="unificada"><span data-t="Unificada">Unificada</span></label>
+            </div></fieldset>
+          <fieldset class="ajuste"><legend>Botones de las ventanas</legend>
+            <div class="segmentos">
+              <label><input type="radio" name="botones" value="windows" checked><span data-t="Windows">Windows</span></label>
+              <label><input type="radio" name="botones" value="linux"><span data-t="Linux">Linux</span></label>
+              <label><input type="radio" name="botones" value="mac"><span data-t="Mac">Mac</span></label>
+            </div></fieldset>
+        </div>
+      </section>
+
+      <section class="v v-archivos" id="v-archivos" aria-label="Archivos" tabindex="-1" hidden>
+        <div class="cab"><span>Archivos</span><div class="botones"><button type="button" class="minimizar" aria-label="Minimizar: Archivos"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9"/></svg></i></button><button type="button" class="agrandar" aria-label="Agrandar o restaurar: Archivos"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5h9v9h-9z"/></svg></i></button><button type="button" class="cerrar" aria-label="Cerrar: Archivos"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></i></button></div></div>
+        <div class="dos">
+          <div class="lateral">
+            <button type="button" data-carpeta="imagenes" aria-current="true">Imágenes</button>
+            <button type="button" data-carpeta="documentos">Documentos</button>
+          </div>
+          <div class="rejilla" id="c-imagenes"><button type="button" data-foto="costa"><img src="portada/fotos/costa.webp" width="900" height="600" loading="lazy" alt=""><span>Costa norte</span></button><button type="button" data-foto="dunas"><img src="portada/fotos/dunas.webp" width="900" height="600" loading="lazy" alt=""><span>Dunas al amanecer</span></button><button type="button" data-foto="horizonte"><img src="portada/fotos/horizonte.webp" width="900" height="600" loading="lazy" alt=""><span>Horizonte</span></button><button type="button" data-foto="luna"><img src="portada/fotos/luna.webp" width="900" height="600" loading="lazy" alt=""><span>Luna sobre el valle</span></button><button type="button" data-foto="medianoche"><img src="portada/fotos/medianoche.webp" width="900" height="600" loading="lazy" alt=""><span>Medianoche</span></button><button type="button" data-foto="sierra"><img src="portada/fotos/sierra.webp" width="900" height="600" loading="lazy" alt=""><span>Sierra con niebla</span></button></div>
+          <div class="rejilla" id="c-documentos" hidden>
+            <button type="button" data-nota="0"><span class="hoja"><svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><g transform="translate(3.8 3.8) scale(2.35)"><path class="s" fill-rule="evenodd" d="M16.14 15.74L16.13 15.74Q15.89 15.99 15.57 16.12Q15.25 16.25 14.9 16.25Q14.87 16.25 14.83 16.25L12.54 17.14C12.35 17.21 12.14 17.17 12 17.03C11.86 16.89 11.82 16.68 11.89 16.49L13.19 14.11Q13.23 13.97 13.28 13.83Q13.41 13.51 13.65 13.27L13.66 13.26L13.66 13.26L17.19 9.73L19.67 12.21ZM17.83 9.09L18.76 8.16Q19.01 7.92 19.33 7.78Q19.65 7.65 20 7.65Q20.35 7.65 20.67 7.78Q20.99 7.92 21.24 8.16Q21.48 8.41 21.62 8.73Q21.75 9.05 21.75 9.4Q21.75 9.75 21.62 10.07Q21.48 10.39 21.24 10.64L20.31 11.57L17.83 9.09Z"/><path class="p" fill-rule="evenodd" d="M6.2 2.6L15.2 2.6C16.75 2.6 18 3.85 18 5.4L18 7.44L17.09 8.35Q16.91 8.53 16.84 8.74Q16.63 8.81 16.45 8.99L13.01 12.43Q12.91 12.51 12.83 12.61Q12.5 12.97 12.31 13.43Q12.25 13.57 12.21 13.72L10.97 15.99Q10.94 16.04 10.92 16.1Q10.54 17.05 11.26 17.77Q11.98 18.49 12.92 18.12L15.03 17.3Q15.52 17.27 15.97 17.09Q16.48 16.88 16.87 16.49L16.88 16.48L16.88 16.48L18 15.36L18 18.6C18 20.15 16.75 21.4 15.2 21.4L6.2 21.4C4.65 21.4 3.4 20.15 3.4 18.6L3.4 5.4C3.4 3.85 4.65 2.6 6.2 2.6ZM14.4 6.75L7 6.75Q6.65 6.75 6.4 7Q6.15 7.25 6.15 7.6Q6.15 7.95 6.4 8.2Q6.65 8.45 7 8.45L14.4 8.45Q14.75 8.45 15 8.2Q15.25 7.95 15.25 7.6Q15.25 7.25 15 7Q14.75 6.75 14.4 6.75ZM11.6 10.55L7 10.55Q6.65 10.55 6.4 10.8Q6.15 11.05 6.15 11.4Q6.15 11.75 6.4 12Q6.65 12.25 7 12.25L11.6 12.25Q11.95 12.25 12.2 12Q12.45 11.75 12.45 11.4Q12.45 11.05 12.2 10.8Q11.95 10.55 11.6 10.55ZM9.6 14.35L7 14.35Q6.65 14.35 6.4 14.6Q6.15 14.85 6.15 15.2Q6.15 15.55 6.4 15.8Q6.65 16.05 7 16.05L9.6 16.05Q9.95 16.05 10.2 15.8Q10.45 15.55 10.45 15.2Q10.45 14.85 10.2 14.6Q9.95 14.35 9.6 14.35Z"/></g></svg></span><span>Lista de la compra</span></button>
+            <button type="button" data-nota="1"><span class="hoja"><svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><g transform="translate(3.8 3.8) scale(2.35)"><path class="s" fill-rule="evenodd" d="M16.14 15.74L16.13 15.74Q15.89 15.99 15.57 16.12Q15.25 16.25 14.9 16.25Q14.87 16.25 14.83 16.25L12.54 17.14C12.35 17.21 12.14 17.17 12 17.03C11.86 16.89 11.82 16.68 11.89 16.49L13.19 14.11Q13.23 13.97 13.28 13.83Q13.41 13.51 13.65 13.27L13.66 13.26L13.66 13.26L17.19 9.73L19.67 12.21ZM17.83 9.09L18.76 8.16Q19.01 7.92 19.33 7.78Q19.65 7.65 20 7.65Q20.35 7.65 20.67 7.78Q20.99 7.92 21.24 8.16Q21.48 8.41 21.62 8.73Q21.75 9.05 21.75 9.4Q21.75 9.75 21.62 10.07Q21.48 10.39 21.24 10.64L20.31 11.57L17.83 9.09Z"/><path class="p" fill-rule="evenodd" d="M6.2 2.6L15.2 2.6C16.75 2.6 18 3.85 18 5.4L18 7.44L17.09 8.35Q16.91 8.53 16.84 8.74Q16.63 8.81 16.45 8.99L13.01 12.43Q12.91 12.51 12.83 12.61Q12.5 12.97 12.31 13.43Q12.25 13.57 12.21 13.72L10.97 15.99Q10.94 16.04 10.92 16.1Q10.54 17.05 11.26 17.77Q11.98 18.49 12.92 18.12L15.03 17.3Q15.52 17.27 15.97 17.09Q16.48 16.88 16.87 16.49L16.88 16.48L16.88 16.48L18 15.36L18 18.6C18 20.15 16.75 21.4 15.2 21.4L6.2 21.4C4.65 21.4 3.4 20.15 3.4 18.6L3.4 5.4C3.4 3.85 4.65 2.6 6.2 2.6ZM14.4 6.75L7 6.75Q6.65 6.75 6.4 7Q6.15 7.25 6.15 7.6Q6.15 7.95 6.4 8.2Q6.65 8.45 7 8.45L14.4 8.45Q14.75 8.45 15 8.2Q15.25 7.95 15.25 7.6Q15.25 7.25 15 7Q14.75 6.75 14.4 6.75ZM11.6 10.55L7 10.55Q6.65 10.55 6.4 10.8Q6.15 11.05 6.15 11.4Q6.15 11.75 6.4 12Q6.65 12.25 7 12.25L11.6 12.25Q11.95 12.25 12.2 12Q12.45 11.75 12.45 11.4Q12.45 11.05 12.2 10.8Q11.95 10.55 11.6 10.55ZM9.6 14.35L7 14.35Q6.65 14.35 6.4 14.6Q6.15 14.85 6.15 15.2Q6.15 15.55 6.4 15.8Q6.65 16.05 7 16.05L9.6 16.05Q9.95 16.05 10.2 15.8Q10.45 15.55 10.45 15.2Q10.45 14.85 10.2 14.6Q9.95 14.35 9.6 14.35Z"/></g></svg></span><span>Ideas del viaje</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="v v-fotos" id="v-fotos" aria-label="Fotos" tabindex="-1" hidden>
+        <div class="cab"><span>Fotos</span><div class="botones"><button type="button" class="minimizar" aria-label="Minimizar: Fotos"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9"/></svg></i></button><button type="button" class="agrandar" aria-label="Agrandar o restaurar: Fotos"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5h9v9h-9z"/></svg></i></button><button type="button" class="cerrar" aria-label="Cerrar: Fotos"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></i></button></div></div>
+        <div class="fotos">
+          <img id="foto" src="portada/fotos/costa.webp" width="900" height="600" loading="lazy" alt="Costa norte">
+          <div class="mandos">
+            <label>Luz<input type="range" id="luz" min="50" max="150" value="100"></label>
+            <label>Contraste<input type="range" id="contraste" min="50" max="160" value="100"></label>
+            <button type="button" class="secundario" id="restablecer">Restablecer</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="v v-notas" id="v-notas" aria-label="Notas" tabindex="-1" hidden>
+        <div class="cab"><span>Notas</span><div class="botones"><button type="button" class="minimizar" aria-label="Minimizar: Notas"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9"/></svg></i></button><button type="button" class="agrandar" aria-label="Agrandar o restaurar: Notas"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5h9v9h-9z"/></svg></i></button><button type="button" class="cerrar" aria-label="Cerrar: Notas"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></i></button></div></div>
+        <label class="oculto" for="nota">Texto de la nota</label>
+        <textarea id="nota" spellcheck="false"></textarea>
+        <output id="recuento"></output>
+      </section>
+
+      <section class="v v-calculadora" id="v-calculadora" aria-label="Calculadora" tabindex="-1" hidden>
+        <div class="cab"><span>Calculadora</span><div class="botones"><button type="button" class="minimizar" aria-label="Minimizar: Calculadora"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9"/></svg></i></button><button type="button" class="agrandar" aria-label="Agrandar o restaurar: Calculadora"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5h9v9h-9z"/></svg></i></button><button type="button" class="cerrar" aria-label="Cerrar: Calculadora"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></i></button></div></div>
+        <div class="cuenta"><div id="c-cuenta"></div><output id="c-valor">0</output></div>
+        <div class="teclas"><button type="button" data-tecla="C" class="op" aria-label="Borrar todo">C</button><button type="button" data-tecla="⌫" class="op" aria-label="Borrar">⌫</button><button type="button" data-tecla="%" class="op" aria-label="Por ciento">%</button><button type="button" data-tecla="÷" class="op" aria-label="Entre">÷</button><button type="button" data-tecla="7">7</button><button type="button" data-tecla="8">8</button><button type="button" data-tecla="9">9</button><button type="button" data-tecla="×" class="op" aria-label="Por">×</button><button type="button" data-tecla="4">4</button><button type="button" data-tecla="5">5</button><button type="button" data-tecla="6">6</button><button type="button" data-tecla="−" class="op" aria-label="Menos">−</button><button type="button" data-tecla="1">1</button><button type="button" data-tecla="2">2</button><button type="button" data-tecla="3">3</button><button type="button" data-tecla="+" class="op" aria-label="Más">+</button><button type="button" data-tecla="±" aria-label="Cambiar el signo">±</button><button type="button" data-tecla="0">0</button><button type="button" data-tecla=",">,</button><button type="button" data-tecla="=" class="igual" aria-label="Igual">=</button></div>
+      </section>
+
+      <div class="dock pieza" role="group" aria-label="Dock">
+        <button type="button" data-dock="centro" aria-label="Centro"><svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><g transform="translate(3.8 3.8) scale(2.35)"><path class="s" fill-rule="evenodd" d="M9.4 12C9.4 13.44 10.56 14.6 12 14.6C13.44 14.6 14.6 13.44 14.6 12C14.6 10.56 13.44 9.4 12 9.4C10.56 9.4 9.4 10.56 9.4 12Z"/><path class="p" fill-rule="evenodd" d="M4.1 12C4.1 11.69 4.12 11.38 4.15 11.08L3.51 10.81Q3.11 10.65 2.81 10.34Q2.51 10.04 2.35 9.65Q2.18 9.25 2.18 8.82Q2.18 8.4 2.35 8Q2.51 7.61 2.81 7.3Q3.11 7 3.51 6.84Q3.9 6.67 4.33 6.67Q4.76 6.67 5.15 6.84L5.8 7.1C6.18 6.62 6.62 6.18 7.1 5.8L6.84 5.15Q6.67 4.76 6.67 4.33Q6.67 3.9 6.84 3.51Q7 3.11 7.3 2.81Q7.61 2.51 8 2.35Q8.4 2.18 8.82 2.18Q9.25 2.18 9.65 2.35Q10.04 2.51 10.34 2.81Q10.65 3.11 10.81 3.51L11.08 4.15C11.38 4.12 11.69 4.1 12 4.1C12.31 4.1 12.62 4.12 12.92 4.15L13.19 3.51Q13.35 3.11 13.66 2.81Q13.96 2.51 14.35 2.35Q14.75 2.18 15.18 2.18Q15.6 2.18 16 2.35Q16.39 2.51 16.7 2.81Q17 3.11 17.16 3.51Q17.33 3.9 17.33 4.33Q17.33 4.76 17.16 5.15L16.9 5.8C17.38 6.18 17.82 6.62 18.2 7.1L18.85 6.84Q19.24 6.67 19.67 6.67Q20.1 6.67 20.49 6.84Q20.89 7 21.19 7.3Q21.49 7.61 21.65 8Q21.82 8.4 21.82 8.82Q21.82 9.25 21.65 9.65Q21.49 10.04 21.19 10.34Q20.89 10.65 20.49 10.81L19.85 11.08C19.88 11.38 19.9 11.69 19.9 12C19.9 12.31 19.88 12.62 19.85 12.92L20.49 13.19Q20.89 13.35 21.19 13.66Q21.49 13.96 21.65 14.35Q21.82 14.75 21.82 15.18Q21.82 15.6 21.65 16Q21.49 16.39 21.19 16.7Q20.89 17 20.49 17.16Q20.1 17.33 19.67 17.33Q19.24 17.33 18.85 17.16L18.2 16.9C17.82 17.38 17.38 17.82 16.9 18.2L17.16 18.85Q17.33 19.24 17.33 19.67Q17.33 20.1 17.16 20.49Q17 20.89 16.7 21.19Q16.39 21.49 16 21.65Q15.6 21.82 15.18 21.82Q14.75 21.82 14.35 21.65Q13.96 21.49 13.66 21.19Q13.35 20.89 13.19 20.49L12.92 19.85C12.62 19.88 12.31 19.9 12 19.9C11.69 19.9 11.38 19.88 11.08 19.85L10.81 20.49Q10.65 20.89 10.34 21.19Q10.04 21.49 9.65 21.65Q9.25 21.82 8.82 21.82Q8.4 21.82 8 21.65Q7.61 21.49 7.3 21.19Q7 20.89 6.84 20.49Q6.67 20.1 6.67 19.67Q6.67 19.24 6.84 18.85L7.1 18.2C6.62 17.82 6.18 17.38 5.8 16.9L5.15 17.16Q4.76 17.33 4.33 17.33Q3.9 17.33 3.51 17.16Q3.11 17 2.81 16.7Q2.51 16.39 2.35 16Q2.18 15.6 2.18 15.18Q2.18 14.75 2.35 14.35Q2.51 13.96 2.81 13.66Q3.11 13.35 3.51 13.19L4.15 12.92C4.12 12.62 4.1 12.31 4.1 12ZM7.6 12C7.6 14.43 9.57 16.4 12 16.4C14.43 16.4 16.4 14.43 16.4 12C16.4 9.57 14.43 7.6 12 7.6C9.57 7.6 7.6 9.57 7.6 12Z"/></g></svg></button>
+        <button type="button" data-dock="archivos" aria-label="Archivos"><svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><g transform="translate(3.8 3.8) scale(2.35)"><path class="s" fill-rule="evenodd" d="M4.8 3.6L8.9 3.6C9.51 3.6 10.09 3.86 10.5 4.3L11.8 5.7L19.2 5.7C20.53 5.7 21.6 6.77 21.6 8.1L21.6 9.18Q20.77 8.45 19.2 8.45L4.8 8.45Q3.23 8.45 2.4 9.18L2.4 6C2.4 4.67 3.47 3.6 4.8 3.6Z"/><path class="p" fill-rule="evenodd" d="M4.8 9.4L19.2 9.4C20.53 9.4 21.6 10.47 21.6 11.8L21.6 18C21.6 19.33 20.53 20.4 19.2 20.4L4.8 20.4C3.47 20.4 2.4 19.33 2.4 18L2.4 11.8C2.4 10.47 3.47 9.4 4.8 9.4Z"/></g></svg></button>
+        <button type="button" data-dock="fotos" aria-label="Fotos"><svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><g transform="translate(3.8 3.8) scale(2.35)"><path class="s" fill-rule="evenodd" d="M16.6 6Q16.88 6 17.14 6.11Q17.39 6.21 17.59 6.41Q17.79 6.61 17.89 6.86Q18 7.12 18 7.4L18 14.25L15.2 14.25L15.2 8.8L9.75 8.8L9.75 6ZM5.05 8.8L3.4 8.8Q3.12 8.8 2.86 8.69Q2.61 8.59 2.41 8.39Q2.21 8.19 2.11 7.94Q2 7.68 2 7.4Q2 7.12 2.11 6.86Q2.21 6.61 2.41 6.41Q2.61 6.21 2.86 6.11Q3.12 6 3.4 6L5.05 6L5.05 8.8ZM15.2 18.95L18 18.95L18 20.6Q18 20.88 17.89 21.14Q17.79 21.39 17.59 21.59Q17.39 21.79 17.14 21.89Q16.88 22 16.6 22Q16.32 22 16.06 21.89Q15.81 21.79 15.61 21.59Q15.41 21.39 15.31 21.14Q15.2 20.88 15.2 20.6L15.2 18.95Z"/><path class="p" fill-rule="evenodd" d="M8.8 15.2L20.6 15.2Q20.88 15.2 21.14 15.31Q21.39 15.41 21.59 15.61Q21.79 15.81 21.89 16.06Q22 16.32 22 16.6Q22 16.88 21.89 17.14Q21.79 17.39 21.59 17.59Q21.39 17.79 21.14 17.89Q20.88 18 20.6 18L7.4 18Q7.12 18 6.86 17.89Q6.61 17.79 6.41 17.59Q6.21 17.39 6.11 17.14Q6 16.88 6 16.6L6 3.4Q6 3.12 6.11 2.86Q6.21 2.61 6.41 2.41Q6.61 2.21 6.86 2.11Q7.12 2 7.4 2Q7.68 2 7.94 2.11Q8.19 2.21 8.39 2.41Q8.59 2.61 8.69 2.86Q8.8 3.12 8.8 3.4L8.8 15.2Z"/></g></svg></button>
+        <button type="button" data-dock="notas" aria-label="Notas"><svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><g transform="translate(3.8 3.8) scale(2.35)"><path class="s" fill-rule="evenodd" d="M16.14 15.74L16.13 15.74Q15.89 15.99 15.57 16.12Q15.25 16.25 14.9 16.25Q14.87 16.25 14.83 16.25L12.54 17.14C12.35 17.21 12.14 17.17 12 17.03C11.86 16.89 11.82 16.68 11.89 16.49L13.19 14.11Q13.23 13.97 13.28 13.83Q13.41 13.51 13.65 13.27L13.66 13.26L13.66 13.26L17.19 9.73L19.67 12.21ZM17.83 9.09L18.76 8.16Q19.01 7.92 19.33 7.78Q19.65 7.65 20 7.65Q20.35 7.65 20.67 7.78Q20.99 7.92 21.24 8.16Q21.48 8.41 21.62 8.73Q21.75 9.05 21.75 9.4Q21.75 9.75 21.62 10.07Q21.48 10.39 21.24 10.64L20.31 11.57L17.83 9.09Z"/><path class="p" fill-rule="evenodd" d="M6.2 2.6L15.2 2.6C16.75 2.6 18 3.85 18 5.4L18 7.44L17.09 8.35Q16.91 8.53 16.84 8.74Q16.63 8.81 16.45 8.99L13.01 12.43Q12.91 12.51 12.83 12.61Q12.5 12.97 12.31 13.43Q12.25 13.57 12.21 13.72L10.97 15.99Q10.94 16.04 10.92 16.1Q10.54 17.05 11.26 17.77Q11.98 18.49 12.92 18.12L15.03 17.3Q15.52 17.27 15.97 17.09Q16.48 16.88 16.87 16.49L16.88 16.48L16.88 16.48L18 15.36L18 18.6C18 20.15 16.75 21.4 15.2 21.4L6.2 21.4C4.65 21.4 3.4 20.15 3.4 18.6L3.4 5.4C3.4 3.85 4.65 2.6 6.2 2.6ZM14.4 6.75L7 6.75Q6.65 6.75 6.4 7Q6.15 7.25 6.15 7.6Q6.15 7.95 6.4 8.2Q6.65 8.45 7 8.45L14.4 8.45Q14.75 8.45 15 8.2Q15.25 7.95 15.25 7.6Q15.25 7.25 15 7Q14.75 6.75 14.4 6.75ZM11.6 10.55L7 10.55Q6.65 10.55 6.4 10.8Q6.15 11.05 6.15 11.4Q6.15 11.75 6.4 12Q6.65 12.25 7 12.25L11.6 12.25Q11.95 12.25 12.2 12Q12.45 11.75 12.45 11.4Q12.45 11.05 12.2 10.8Q11.95 10.55 11.6 10.55ZM9.6 14.35L7 14.35Q6.65 14.35 6.4 14.6Q6.15 14.85 6.15 15.2Q6.15 15.55 6.4 15.8Q6.65 16.05 7 16.05L9.6 16.05Q9.95 16.05 10.2 15.8Q10.45 15.55 10.45 15.2Q10.45 14.85 10.2 14.6Q9.95 14.35 9.6 14.35Z"/></g></svg></button>
+        <button type="button" data-dock="calculadora" aria-label="Calculadora"><svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><g transform="translate(3.8 3.8) scale(2.35)"><path class="s" fill-rule="evenodd" d="M8.9 6L15.1 6C15.49 6 15.8 6.31 15.8 6.7L15.8 7.9C15.8 8.29 15.49 8.6 15.1 8.6L8.9 8.6C8.51 8.6 8.2 8.29 8.2 7.9L8.2 6.7C8.2 6.31 8.51 6 8.9 6Z"/><path class="p" fill-rule="evenodd" d="M7.6 2.4L16.4 2.4C18.06 2.4 19.4 3.74 19.4 5.4L19.4 18.6C19.4 20.26 18.06 21.6 16.4 21.6L7.6 21.6C5.94 21.6 4.6 20.26 4.6 18.6L4.6 5.4C4.6 3.74 5.94 2.4 7.6 2.4ZM8.6 5.1C7.88 5.1 7.3 5.68 7.3 6.4L7.3 8.2C7.3 8.92 7.88 9.5 8.6 9.5L15.4 9.5C16.12 9.5 16.7 8.92 16.7 8.2L16.7 6.4C16.7 5.68 16.12 5.1 15.4 5.1ZM15.4 16L12 16Q11.54 16 11.22 16.32Q10.9 16.64 10.9 17.1Q10.9 17.56 11.22 17.88Q11.54 18.2 12 18.2L15.4 18.2Q15.86 18.2 16.18 17.88Q16.5 17.56 16.5 17.1Q16.5 16.64 16.18 16.32Q15.86 16 15.4 16ZM7.5 17.1C7.5 17.71 7.99 18.2 8.6 18.2C9.21 18.2 9.7 17.71 9.7 17.1C9.7 16.49 9.21 16 8.6 16C7.99 16 7.5 16.49 7.5 17.1ZM10.9 13C10.9 13.61 11.39 14.1 12 14.1C12.61 14.1 13.1 13.61 13.1 13C13.1 12.39 12.61 11.9 12 11.9C11.39 11.9 10.9 12.39 10.9 13ZM7.5 13C7.5 13.61 7.99 14.1 8.6 14.1C9.21 14.1 9.7 13.61 9.7 13C9.7 12.39 9.21 11.9 8.6 11.9C7.99 11.9 7.5 12.39 7.5 13ZM14.3 13C14.3 13.61 14.79 14.1 15.4 14.1C16.01 14.1 16.5 13.61 16.5 13C16.5 12.39 16.01 11.9 15.4 11.9C14.79 11.9 14.3 12.39 14.3 13Z"/></g></svg></button>
+      </div>
+    </div>
+    <p class="pie ancho bajo-pantalla"><span>Es una recreación del escritorio para esta web, no el sistema de verdad. Cierra las ventanas sin miedo: se vuelven a abrir desde el dock.</span></p>
+  </section>
+
+  <section class="aplicaciones ancho" id="aplicaciones" aria-labelledby="t-aplicaciones">
+    <div class="presenta">
+      <h2 id="t-aplicaciones">Dieciocho aplicaciones, un solo estilo</h2>
+      <p>Las hemos hecho nosotros para que lo de cada día funcione igual en todas. Archivos, Terminal, Visor, Captura, Monitor y Discos tienen además su versión de KDE, y en el Centro eliges cuál usar.</p>
+    </div>
+    <div class="galeria">
+      <div class="pestanas" role="tablist" aria-label="Aplicaciones" aria-orientation="vertical"><button type="button" role="tab" id="p-fotos" aria-controls="a-fotos" aria-selected="true">Fotos</button><button type="button" role="tab" id="p-tienda" aria-controls="a-tienda" aria-selected="false" tabindex=-1>Tienda</button><button type="button" role="tab" id="p-calendario" aria-controls="a-calendario" aria-selected="false" tabindex=-1>Calendario</button><button type="button" role="tab" id="p-archivos" aria-controls="a-archivos" aria-selected="false" tabindex=-1>Archivos</button><button type="button" role="tab" id="p-musica" aria-controls="a-musica" aria-selected="false" tabindex=-1>Música</button><button type="button" role="tab" id="p-notas" aria-controls="a-notas" aria-selected="false" tabindex=-1>Notas</button><button type="button" role="tab" id="p-monitor" aria-controls="a-monitor" aria-selected="false" tabindex=-1>Monitor</button><button type="button" role="tab" id="p-calculadora" aria-controls="a-calculadora" aria-selected="false" tabindex=-1>Calculadora</button></div>
+      <div>
+        <div class="paneles"><figure role="tabpanel" id="a-fotos" aria-labelledby="p-fotos"><div class="marco"><img src="portada/es/fotos.webp" width="1120" height="700" loading="lazy" alt="Captura de Fotos"></div><figcaption class="leyenda">Ajusta la luz y el color, recorta y guarda una copia. El original no se toca.</figcaption></figure><figure role="tabpanel" id="a-tienda" aria-labelledby="p-tienda"><div class="marco"><img src="portada/es/tienda.webp" width="1120" height="700" loading="lazy" alt="Captura de Tienda"></div><figcaption class="leyenda">Instala, actualiza y quita aplicaciones de Flathub, sin cuenta.</figcaption></figure><figure role="tabpanel" id="a-calendario" aria-labelledby="p-calendario"><div class="marco"><img src="portada/es/calendario.webp" width="1120" height="700" loading="lazy" alt="Captura de Calendario"></div><figcaption class="leyenda">Guarda tus citas en el equipo y avisa a su hora. Puedes suscribirte a otros calendarios.</figcaption></figure><figure role="tabpanel" id="a-archivos" aria-labelledby="p-archivos"><div class="marco"><img src="portada/es/archivos.webp" width="1120" height="700" loading="lazy" alt="Captura de Archivos"></div><figcaption class="leyenda">Imágenes, documentos, discos externos y carpetas de red en la misma ventana.</figcaption></figure><figure role="tabpanel" id="a-musica" aria-labelledby="p-musica"><div class="marco"><img src="portada/es/musica.webp" width="1120" height="700" loading="lazy" alt="Captura de Música"></div><figcaption class="leyenda">Tus canciones por álbum, artista o lista, con controles en la barra.</figcaption></figure><figure role="tabpanel" id="a-notas" aria-labelledby="p-notas"><div class="marco"><img src="portada/es/notas.webp" width="1120" height="700" loading="lazy" alt="Captura de Notas"></div><figcaption class="leyenda">Texto sin formato en pestañas. Abre también archivos de código y de configuración.</figcaption></figure><figure role="tabpanel" id="a-monitor" aria-labelledby="p-monitor"><div class="marco"><img src="portada/es/monitor.webp" width="1120" height="700" loading="lazy" alt="Captura de Monitor"></div><figcaption class="leyenda">Enseña qué gasta procesador, memoria, disco y red, y cierra lo que se ha colgado.</figcaption></figure><figure role="tabpanel" id="a-calculadora" aria-labelledby="p-calculadora"><div class="marco suelta"><img src="portada/es/calculadora.webp" width="340" height="576" loading="lazy" alt="Captura de Calculadora"></div><figcaption class="leyenda">Cuentas de cada día, científica y cambio de unidades.</figcaption></figure></div>
+        <p class="ademas">También vienen Terminal, Visor, Captura, Vídeos, Discos, Grabadora, Reloj, Cámara, Escáner y Visor de eventos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="volver" id="volver" aria-labelledby="t-volver">
+    <div class="ancho">
+      <div class="presenta">
+        <h2 id="t-volver">Si algo sale mal, vuelve atrás</h2>
+        <p>Antes de cambiar los paquetes del sistema se guarda un punto de restauración. Las aplicaciones de la Tienda van aparte.<span class="con-js"> Elige uno en este ejemplo y mira qué cambia.</span></p>
+      </div>
+      <fieldset class="linea">
+        <legend class="oculto">Punto al que volver</legend>
+        <div class="via sistema" id="sistema" data-punto="3">
+          <span>Sistema</span>
+          <div class="carril">
+            <label><input type="radio" name="punto" value="0"><i></i><small>Lunes</small></label>
+            <label><input type="radio" name="punto" value="1"><i></i><small>Miércoles</small></label>
+            <label><input type="radio" name="punto" value="2"><i></i><small>Viernes</small></label>
+            <label><input type="radio" name="punto" value="3" checked><i></i><small>Ahora</small></label>
+          </div>
+        </div>
+        <div class="via">
+          <span>Tus archivos</span>
+          <div class="carril" aria-hidden="true">
+            <span class="archivo a"><small>Una foto</small></span>
+            <span class="archivo b"><small>Una carta</small></span>
+          </div>
+        </div>
+      </fieldset>
+      <div class="resultado">
+        <output id="resultado">El sistema está al día. Tienes tres puntos a los que volver.</output>
+        <p>Se elige desde el Centro. Si el equipo no llega a arrancar, los puntos salen en el menú de inicio. Los de restauración no guardan tus documentos: para eso están las copias de seguridad en un disco externo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="costumbre ancho" id="windows" aria-labelledby="t-windows">
+    <div>
+      <h2 id="t-windows">Las manos ya saben cómo va</h2>
+      <dl>
+        <div><dt><kbd>Windows</kbd></dt><dd>Abre el menú y busca mientras escribes</dd></div>
+        <div><dt><kbd>Windows</kbd><kbd>E</kbd></dt><dd>Abre Archivos</dd></div>
+        <div><dt><kbd>Windows</kbd><kbd>X</kbd></dt><dd>Abre el menú rápido, igual que el clic derecho en el logotipo</dd></div>
+        <div><dt><kbd>Ctrl</kbd><kbd>Mayús</kbd><kbd>Esc</kbd></dt><dd>Abre el Monitor</dd></div>
+        <div><dt>Doble clic en un .exe</dt><dd>Lo abre con Proton en un espacio propio. Muchos programas funcionan; otros, no</dd></div>
+      </dl>
+    </div>
+    <figure class="menu-logo">
+      <img src="portada/es/menu.webp" width="300" height="441" loading="lazy" alt="Menú rápido de SecretOS, con accesos a energía, red, discos, eventos y sesión.">
+      <figcaption class="pie">El menú rápido, abierto con el clic derecho.</figcaption>
+    </figure>
+  </section>
+
+  <section class="protege ancho" id="protecciones" aria-labelledby="t-protege">
+    <div class="fijo">
+      <h2 id="t-protege">Tú decides cuánto te protege</h2>
+      <p>SecretOS no nos manda nada: ni telemetría, ni informes de errores, ni identificadores. Estas ocho opciones limitan lo que ven los demás.</p>
+      <div class="medidor" id="medidor" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p id="cuantas" role="status">4 de 8 activadas</p>
+      <div class="segmentos" role="radiogroup" aria-label="Perfil">
+        <label><input type="radio" name="perfil" value="rec" checked><span data-t="Recomendado">Recomendado</span></label>
+        <label><input type="radio" name="perfil" value="no"><span data-t="Nada">Nada</span></label>
+        <label><input type="radio" name="perfil" value="si"><span data-t="Todo">Todo</span></label>
+      </div>
+    </div>
+    <ul class="lista" id="lista"><li><label><span><strong>Ocultar identificadores del equipo</strong><small>El nombre y los números de serie no salen a la red.</small></span><input type="checkbox" role="switch" data-rec="1" checked><span class="pista"></span></label></li><li><label><span><strong>MAC nueva en cada conexión</strong><small>La red te ve como un equipo distinto cada vez.</small></span><input type="checkbox" role="switch" data-rec="0"><span class="pista"></span></label></li><li><label><span><strong>DNS cifrado siempre</strong><small>Tu operador no lee los nombres de las webs que consultas al DNS.</small></span><input type="checkbox" role="switch" data-rec="1" checked><span class="pista"></span></label></li><li><label><span><strong>Cortafuegos en modo sigilo</strong><small>El equipo no contesta a quien lo sondea.</small></span><input type="checkbox" role="switch" data-rec="1" checked><span class="pista"></span></label></li><li><label><span><strong>Bloquear la cámara</strong><small>Ninguna aplicación puede encenderla.</small></span><input type="checkbox" role="switch" data-rec="0"><span class="pista"></span></label></li><li><label><span><strong>Bloquear los micrófonos</strong><small>Los del equipo y los USB. Los de Bluetooth, no.</small></span><input type="checkbox" role="switch" data-rec="0"><span class="pista"></span></label></li><li><label><span><strong>Sin telemetría</strong><small>Apaga la de VS Code y la estadística de paquetes de Arch.</small></span><input type="checkbox" role="switch" data-rec="1" checked><span class="pista"></span></label></li><li><label><span><strong>Bloqueo inmediato</strong><small>Pide la contraseña en cuanto se apaga la pantalla.</small></span><input type="checkbox" role="switch" data-rec="0"><span class="pista"></span></label></li></ul>
+  </section>
+
+  <section class="consumo ancho" id="consumo" aria-labelledby="t-consumo">
+    <div class="presenta">
+      <h2 id="t-consumo">En reposo ocupa 1,1 GB de memoria</h2>
+      <p>Lo medimos con la versión 2026.12.24 recién instalada y los widgets puestos, en una máquina virtual con 4 GB de memoria y 4 núcleos, sin tarjeta gráfica.</p>
+    </div>
+    <figure class="reparto">
+      <figcaption>Memoria, de 4 GB</figcaption>
+      <div class="tira" aria-hidden="true"><i class="t1"></i><i class="t2"></i><i class="t3"></i></div>
+      <dl>
+        <div class="t1"><dt>Ventanas</dt><dd>270 MB</dd></div>
+        <div class="t2"><dt>Escritorio, barra y widgets</dt><dd>225 MB</dd></div>
+        <div class="t3"><dt>Servicios y núcleo</dt><dd>600 MB</dd></div>
+        <div class="t4"><dt>Para tus programas</dt><dd>2,8 GB</dd></div>
+      </dl>
+    </figure>
+    <div class="cifras">
+      <dl>
+        <div><dt>Procesador</dt><dd>0,4 % de media durante 45 segundos sin tocar nada</dd></div>
+        <div><dt>Arranque</dt><dd>Unos 8 segundos, sin contar la BIOS ni el menú de inicio</dd></div>
+        <div><dt>Disco</dt><dd>15 GB con Steam, Spotify, VS Code, Firefox y Discord. De ellos, 4,9 GB son la copia para reinstalar sin USB</dd></div>
+        <div><dt>Tarjeta gráfica y batería</dt><dd>Sin medir todavía. El controlador de tu gráfica sumará algo de memoria</dd></div>
+      </dl>
+      <figure>
+        <div class="recorte"><img src="portada/es/ligero.webp" width="1120" height="700" loading="lazy" alt="Modo ligero en el Centro: cada opción dice qué pierdes y qué ganas."></div>
+        <figcaption class="pie">Para bajar más está el Modo ligero. Mide el equipo antes y después de aplicarlo.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="graficas" id="graficas" aria-labelledby="t-graficas">
+    <div class="ancho">
+      <div class="presenta">
+        <h2 id="t-graficas">NVIDIA, AMD e Intel</h2>
+        <p>SecretOS mira qué gráfica y qué procesador tienes y pone su controlador. Los oficiales vienen en la ISO, así que no hace falta internet.</p>
+      </div>
+      <div class="segmentos marcas" role="radiogroup" aria-label="Marca" id="marcas">
+        <label><input type="radio" name="marca" value="nvidia" checked><span data-t="NVIDIA">NVIDIA</span></label>
+        <label><input type="radio" name="marca" value="amd"><span data-t="AMD">AMD</span></label>
+        <label><input type="radio" name="marca" value="intel"><span data-t="Intel">Intel</span></label>
+      </div>
+      <div class="marcas-paneles">
+        <dl data-marca="nvidia">
+          <div><dt>GTX 16, RTX 20 y posteriores</dt><dd>El controlador oficial de NVIDIA, con sus módulos de código abierto. Lleva OpenGL, Vulkan, CUDA y vídeo por hardware.</dd></div>
+          <div><dt>GTX 900 y GTX 10</dt><dd>Arrancan con nouveau, el controlador libre, que también tiene Vulkan. El 580, el último de NVIDIA para ellas, se añade con un clic y necesita internet.</dd></div>
+          <div><dt>Anteriores</dt><dd>Solo nouveau. Los controladores que NVIDIA dejó para ellas no funcionan con Wayland.</dd></div>
+        </dl>
+        <dl data-marca="amd">
+          <div><dt>Radeon HD 7000 y posteriores, e integradas de Ryzen</dt><dd>El controlador del núcleo (amdgpu) con Mesa: OpenGL, Vulkan y vídeo por hardware. Viene siempre instalado.</dd></div>
+          <div><dt>Radeon anteriores</dt><dd>Mesa con OpenGL. No tienen Vulkan, y sin él la mayoría de los juegos de Windows no abre.</dd></div>
+          <div><dt>Procesadores</dt><dd>Las correcciones de AMD para el procesador (microcódigo) se cargan en cada arranque.</dd></div>
+        </dl>
+        <dl data-marca="intel">
+          <div><dt>Arc e integradas Xe</dt><dd>Mesa con OpenGL y Vulkan, vídeo por hardware y Quick Sync para grabar y convertir.</dd></div>
+          <div><dt>Integradas desde Core de 5.ª generación</dt><dd>Mesa con OpenGL y Vulkan, y el controlador de vídeo actual de Intel.</dd></div>
+          <div><dt>Integradas anteriores</dt><dd>Mesa con OpenGL y el controlador de vídeo antiguo. Core de 3.ª y 4.ª generación tienen un Vulkan incompleto; antes de ellas, ninguno.</dd></div>
+          <div><dt>Procesadores</dt><dd>Las correcciones de Intel (microcódigo) y thermald, que evita que el equipo se caliente de más.</dd></div>
+        </dl>
+      </div>
+
+      <div class="hibrida">
+        <div>
+          <h3>Portátiles con dos gráficas</h3>
+          <p>La integrada, de AMD o de Intel, se encarga del escritorio y la NVIDIA duerme. Al abrir Steam o un juego con «jugar», la NVIDIA despierta, lo dibuja y le pasa cada imagen a la integrada.</p>
+          <div class="segmentos" role="radiogroup" aria-label="Qué estás haciendo">
+            <label><input type="radio" name="uso" value="escritorio" checked><span data-t="En el escritorio">En el escritorio</span></label>
+            <label><input type="radio" name="uso" value="juego"><span data-t="En un juego">En un juego</span></label>
+          </div>
+        </div>
+        <ol class="relevo" id="relevo" data-uso="escritorio">
+          <li class="n1"><strong>NVIDIA</strong><span data-e="Dormida" data-j="Dibuja el juego">Dormida</span></li>
+          <li class="n2"><strong>Integrada</strong><span data-e="Dibuja el escritorio" data-j="Pasa la imagen">Dibuja el escritorio</span></li>
+          <li class="n3"><strong>Pantalla</strong><span data-e="Muestra el resultado" data-j="Muestra el resultado">Muestra el resultado</span></li>
+        </ol>
+      </div>
+      <p class="pie">Esta versión se ha probado en máquinas virtuales, que no ven la gráfica real. Falta comprobarla en equipos con cada una de estas marcas.</p>
+    </div>
+  </section>
+
+  <section class="tecnicas ancho" id="tecnologia" aria-labelledby="t-tecnologia">
+    <div class="presenta">
+      <h2 id="t-tecnologia">De qué está hecho</h2>
+      <p>Casi todo es software libre que mantiene mucha gente. Nosotros lo elegimos, lo ajustamos y añadimos las aplicaciones, el Centro, el instalador y el aspecto.</p>
+    </div>
+    <div class="grupo-tec"><h3>La base</h3><dl><div><dt>Arch Linux</dt><dd>Los programas se actualizan de continuo, sin esperar a una versión grande cada varios años.</dd></div><div><dt>linux-zen</dt><dd>El núcleo, ajustado para que el escritorio responda aunque el equipo esté ocupado. Al lado va linux-lts, uno más conservador, por si el primero falla.</dd></div><div><dt>Btrfs y Snapper</dt><dd>El sistema de archivos y quien guarda los puntos de restauración. Cada punto ocupa solo lo que ha cambiado.</dd></div><div><dt>zram</dt><dd>Comprime en la propia memoria lo que no se está usando, antes de recurrir al disco.</dd></div></dl></div><div class="grupo-tec"><h3>El escritorio</h3><dl><div><dt>KDE Plasma en Wayland</dt><dd>Plasma pone las ventanas y los ajustes. Wayland las lleva a la pantalla y no deja que una aplicación espíe a otra.</dd></div><div><dt>Qt, QML, Python y C++</dt><dd>Con Qt y QML dibujamos nuestras aplicaciones y con Python hacemos que funcionen. El cristal y los botones de las ventanas van en C++, porque se dibujan en cada imagen.</dd></div><div><dt>PipeWire</dt><dd>Lleva el sonido, la cámara y la pantalla compartida. El ecualizador es un filtro suyo.</dd></div><div><dt>TLP</dt><dd>Reparte la energía según uses batería o cargador, con tres perfiles.</dd></div></dl></div><div class="grupo-tec"><h3>Los juegos y Windows</h3><dl><div><dt>Proton y umu</dt><dd>Traducen los programas de Windows a Linux. Cada .exe que abres va en su espacio y solo ve Documentos, Descargas y la red.</dd></div><div><dt>NTSYNC</dt><dd>Coordina los hilos de un juego dentro del núcleo, como hace Windows. Así hay menos tirones con el procesador cargado.</dd></div><div><dt>GameMode y MangoHud</dt><dd>El primero pide el máximo rendimiento mientras juegas. El segundo enseña los fotogramas por segundo y las temperaturas.</dd></div></dl></div><div class="grupo-tec"><h3>La seguridad</h3><dl><div><dt>AppArmor y ufw</dt><dd>AppArmor limita qué archivos puede tocar cada servicio. ufw es el cortafuegos y rechaza las conexiones que llegan de fuera.</dd></div><div><dt>LUKS2 y TPM</dt><dd>LUKS2 cifra el disco si lo pides. El chip TPM guarda la llave y la suelta con tu PIN.</dd></div><div><dt>DNS sobre TLS</dt><dd>Cifra la consulta que convierte el nombre de una web en su dirección.</dd></div><div><dt>Ed25519</dt><dd>La firma de cada versión. Tu equipo la comprueba y rechaza una ISO que no sea nuestra.</dd></div></dl></div>
+  </section>
+
+  <section class="pasos" id="instalar" aria-labelledby="t-instalar">
+    <div class="ancho presenta">
+      <h2 id="t-instalar">Se instala en ocho pasos</h2>
+      <p>Todos con el ratón, sin escribir órdenes. El Wi-Fi es opcional: lo que se descarga llega cuando te conectes.</p>
+    </div>
+    <ol tabindex="0" aria-label="Pasos del instalador"><li><div class="recorte"><img src="portada/es/paso-idioma.webp" width="1440" height="900" loading="lazy" alt=""></div><h3>Idioma, teclado y hora</h3><p>Seis idiomas. Al cambiarlo, cambia el instalador en ese momento.</p></li><li><div class="recorte"><img src="portada/es/paso-privacidad.webp" width="1440" height="900" loading="lazy" alt=""></div><h3>Privacidad</h3><p>Un perfil hecho o las ocho opciones una a una.</p></li><li><div class="recorte"><img src="portada/es/paso-navegador.webp" width="1440" height="900" loading="lazy" alt=""></div><h3>Navegador</h3><p>Ocho, por orden alfabético y sin ninguno marcado.</p></li><li><div class="recorte"><img src="portada/es/paso-apps.webp" width="1440" height="900" loading="lazy" alt=""></div><h3>Aplicaciones</h3><p>Vienen marcadas cuatro. Quita las que no quieras.</p></li><li><div class="recorte"><img src="portada/es/paso-disco.webp" width="1440" height="900" loading="lazy" alt=""></div><h3>Disco</h3><p>Elige dónde se instala y si quieres cifrarlo.</p></li></ol>
+  </section>
+
+  <section class="limites ancho" aria-labelledby="t-limites">
+    <h2 id="t-limites">Lo que conviene saber antes</h2>
+    <dl>
+      <div><dt>El disco que elijas se borra</dt><dd>Entero. Si tienes Windows en el mismo disco, desaparece. Guarda antes tus archivos en otro sitio.</dd></div>
+      <div><dt>Hay que desactivar el arranque seguro</dt><dd>Se apaga en la BIOS antes de instalar. Después se puede volver a activar desde el Centro, con claves propias de tu equipo.</dd></div>
+      <div><dt>Falta probarla en más equipos</dt><dd>Esta versión está probada de principio a fin en máquinas virtuales. Con tu gráfica, tu Wi-Fi o tu lector de huellas puede haber sorpresas.</dd></div>
+      <div><dt>Los juegos con anticheat son experimentales</dt><dd>Hay un modo que usa la vía oficial de Easy Anti-Cheat, pero todavía no lo hemos probado con ningún juego, tampoco con Fortnite.</dd></div>
+    </dl>
+  </section>
+
+  <section class="descargar" id="descargar" aria-labelledby="t-descargar">
+    <div class="ancho">
+      <h2 id="t-descargar">Descarga SecretOS</h2>
+      <div class="cabeza">
+        <p>Necesitas un USB de 8 GB o más, un PC de 64 bits con UEFI y un disco de 30 GB o más.</p>
+        <div class="segmentos" role="radiogroup" aria-label="Desde qué sistema lo preparas" id="sistemas">
+          <label><input type="radio" name="so" value="windows" checked><span data-t="Desde Windows">Desde Windows</span></label>
+          <label><input type="radio" name="so" value="linux"><span data-t="Desde Linux o Mac">Desde Linux o Mac</span></label>
+        </div>
+      </div>
+      <ol class="guia">
+        <li><h3>Baja las tres partes</h3>
+          <div><p>GitHub no admite archivos tan grandes, por eso va dividida. Guárdalas en la misma carpeta.</p>
+            <p class="enlaces"><a href="https://github.com/MrSecret-Official/SecretOS/releases/download/v2026.12.24/secretos.iso.part01">Parte 1, 2 GB</a><a href="https://github.com/MrSecret-Official/SecretOS/releases/download/v2026.12.24/secretos.iso.part02">Parte 2, 2 GB</a><a href="https://github.com/MrSecret-Official/SecretOS/releases/download/v2026.12.24/secretos.iso.part03">Parte 3, 1,2 GB</a></p></div></li>
+        <li><h3>Únelas</h3>
+          <div>
+            <p data-so="windows">Abre el símbolo del sistema en esa carpeta y pega esto:</p>
+            <div class="orden" data-so="windows"><pre tabindex="0"><code>copy /b secretos.iso.part01 + secretos.iso.part02 + secretos.iso.part03 secretos.iso</code></pre><button type="button">Copiar</button></div>
+            <p data-so="linux">Abre una terminal en esa carpeta y pega esto:</p>
+            <div class="orden" data-so="linux"><pre tabindex="0"><code>cat secretos.iso.part0? &gt; secretos.iso</code></pre><button type="button">Copiar</button></div>
+          </div></li>
+        <li><h3>Comprueba que ha llegado bien</h3>
+          <div>
+            <p class="sin-js">Desde Windows:</p>
+            <div class="orden" data-so="windows"><pre tabindex="0"><code>certutil -hashfile secretos.iso SHA256</code></pre><button type="button">Copiar</button></div>
+            <p class="sin-js">Desde Linux:</p>
+            <div class="orden" data-so="linux"><pre tabindex="0"><code>sha256sum secretos.iso</code></pre><button type="button">Copiar</button></div>
+            <p data-so="linux">En un Mac, la orden es <code>shasum -a 256 secretos.iso</code>.</p>
+            <p>El resultado tiene que ser este:</p>
+            <p class="suma"><code>4f8fcc3969062cc5f01ab0b8a6c8c1099b0705d208382cadea8fa33d746f931f</code></p>
+          </div></li>
+        <li><h3>Grábala en un USB</h3>
+          <div><p>Con <a href="https://rufus.ie/">Rufus</a>, elige el modo «Imagen DD» cuando pregunte. También sirve <a href="https://etcher.balena.io/">balenaEtcher</a>. Todo lo que haya en el USB se borra.</p></div></li>
+        <li><h3>Arranca desde el USB</h3>
+          <div><p>Entra en la BIOS, desactiva el arranque seguro y elige el USB. El instalador se abre solo.</p></div></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="final ancho">
+  <div class="autor"><img src="portada/autor.webp" width="40" height="40" loading="lazy" alt=""><span>MrSecret<small>Secret Studios</small></span></div>
+  <nav aria-label="Más información"><a href="privacidad/">Privacidad</a><a href="terminos/">Términos</a><a href="licencias/">Licencias</a><a href="https://github.com/MrSecret-Official/SecretOS">GitHub</a><a href="mailto:mrsecret_official@protonmail.com">mrsecret_official@protonmail.com</a></nav>
+  <p class="pie">Esta web no usa cookies ni analítica y no carga nada de otros servidores. La aloja GitHub, que registra las visitas por seguridad. SecretOS no está afiliado a Arch Linux ni a KDE. © 2026 Secret Studios.</p>
+</footer>
+</body>
+</html>
