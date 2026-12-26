@@ -31,10 +31,10 @@
 
 <header class="cabecera ancho">
   <a class="marca" href="../../en/"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M21.561 6.56A11 11 0 0 0 1.167 13.91Q1.265 14.4 1.765 14.423L13.137 14.9A2.4 2.4 0 1 1 13.137 16.5L2.702 16.977Q2.202 17 2.439 17.44A11 11 0 0 0 22.833 10.09Q22.735 9.6 22.235 9.577L10.863 9.1A2.4 2.4 0 1 1 10.863 7.5L21.298 7.023Q21.798 7 21.561 6.56Z"/></svg>SecretOS</a>
-  <nav aria-label="Documents"><a href="../../en/privacy/" aria-current=page>Privacy</a><a href="../../en/terms/">Terms</a><a href="../../en/licences/">Licences</a></nav>
+  <nav aria-label="Documents"><a href="../../en/privacy/" aria-current=page>Privacy</a><a href="../../en/terms/">Terms</a><a href="../../en/licences/">Licences</a><a href="../../en/disclaimer/">Disclaimer</a></nav>
   <a class=idioma href="../../privacidad/" hreflang="es" lang="es">Español</a>
   <a class="boton menor" href="../../en/#descargar">Download</a>
-  <details class="menu"><summary>Menu</summary><div><a href="../../en/privacy/" aria-current=page>Privacy</a><a href="../../en/terms/">Terms</a><a href="../../en/licences/">Licences</a><a href="../../privacidad/" hreflang="es" lang="es">Español</a></div></details>
+  <details class="menu"><summary>Menu</summary><div><a href="../../en/privacy/" aria-current=page>Privacy</a><a href="../../en/terms/">Terms</a><a href="../../en/licences/">Licences</a><a href="../../en/disclaimer/">Disclaimer</a><a href="../../privacidad/" hreflang="es" lang="es">Español</a></div></details>
 </header>
 
 <main id="contenido" tabindex="-1">
@@ -42,7 +42,7 @@
 <header class="ancho"><div>
 <h1>Privacy</h1>
 <p class="entradilla">Secret Studios receives nothing from your computer. SecretOS does connect to others to update itself or tell you the weather, and they are all listed here: what they see and how to turn them off.</p>
-</div><dl class="meta"><div><dt>Version</dt><dd>1.0</dd></div><div><dt>In force since</dt><dd>December 24, 2026</dd></div><div><dt>Applies to</dt><dd>SecretOS 2026.12.24 and this website</dd></div></dl></header>
+</div><dl class="meta"><div><dt>Version</dt><dd>1.1</dd></div><div><dt>In force since</dt><dd>December 26, 2026</dd></div><div><dt>Applies to</dt><dd>SecretOS 2026.12.26-3 and this website</dd></div></dl></header>
 <section class="esencial" aria-labelledby="t-esencial"><div class="ancho"><h2 id="t-esencial">The essentials</h2><ol>
 <li><strong>We don’t collect data</strong>There is no telemetry, no crash reports, no accounts and no identifiers. We have no servers that could receive them either.</li>
 <li><strong>Some connections are automatic</strong>They go to Arch Linux, GitHub, Flathub, Open-Meteo and others. As with any website, whoever answers sees your IP address.</li>
@@ -89,12 +89,13 @@
 <section id="chosen" aria-labelledby="t-chosen">
 <h2 id="t-chosen">Connections you make</h2>
 <ul>
-<li><strong>Store.</strong> Flathub receives what you search for and your language.</li>
+<li><strong>Store.</strong> Flathub receives what you search for and your language. If you open or have installed an app published on GitHub, such as BitChord, the Store asks there for its latest version.</li>
 <li><strong>Changing the weather city.</strong> Open-Meteo receives the name you type.</li>
 <li><strong>Subscribed calendars.</strong> Each calendar’s server sees when you check it. While Calendar is open they are checked automatically, once an hour at most.</li>
 <li><strong>Windows programs.</strong> The first time you open an .exe, umu and Proton are downloaded. After that the program connects wherever it wants, as it does on Windows.</li>
 <li><strong>Games with anti-cheat.</strong> The mode downloads its kernel from CachyOS and, if you ask for them, the Epic launcher and GeForce NOW. The game talks to Epic, and Easy Anti-Cheat examines the system while you play.</li>
 <li><strong>Public networks.</strong> For up to 12 hours this mode uses the DNS of the network you are on, so its sign-in page can appear.</li>
+<li><strong>Drivers.</strong> When you press Look, the Linux firmware catalog (LVFS, fwupd.org) gets a request for its list, with your Linux version and language. Your devices are compared on your computer. Going back to an earlier NVIDIA version downloads it from the Arch Linux archive.</li>
 <li><strong>Animated wallpapers.</strong> A wallpaper that is a web page connects to that page.</li>
 </ul>
 </section>
@@ -102,10 +103,11 @@
 <h2 id="t-assistant">AI Assistant</h2>
 <p>It comes turned off, and nothing is installed until you turn it on. When you do, you choose who to talk to:</p>
 <ul>
-<li><strong>Claude, ChatGPT or Gemini.</strong> Your messages and any files you give it go to Anthropic, OpenAI or Google, with your account and their privacy policy.</li>
+<li><strong>Claude, ChatGPT or Gemini.</strong> Your messages and the files it reads go to Anthropic, OpenAI or Google, with your account and their privacy policy.</li>
 <li><strong>A model on your computer.</strong> It is downloaded from the Ollama registry. The conversation doesn’t leave your computer.</li>
 <li><strong>Another server.</strong> Your messages go to the address you enter.</li>
 </ul>
+<p>It works in a closed space: it only sees the “AI Assistant” folder in your documents and the folder you share with it. If it asks for a diagnostic report, your name, folders, networks and addresses are removed first.</p>
 <p>If you use an access key, it is stored unencrypted in your home folder, in a file only your user can read.</p>
 </section>
 <section id="apps" aria-labelledby="t-apps">
@@ -155,7 +157,7 @@
 <section id="changes" aria-labelledby="t-changes">
 <h2 id="t-changes">Changes to this policy</h2>
 <p>If something important changes, we will publish it here before it applies, with a new version and date. If a translation says something different, the Spanish text prevails.</p>
-<dl><div><dt>Version 1.0, December 24, 2026</dt><dd>The first one.</dd></div></dl>
+<dl><div><dt>Version 1.1, December 26, 2026</dt><dd>The Drivers page checks for BIOS and firmware versions and can bring back an earlier version of the NVIDIA driver.</dd></div><div><dt>Version 1.0, December 24, 2026</dt><dd>The first one.</dd></div></dl>
 </section>
 </div>
 </div>
@@ -164,7 +166,7 @@
 
 <footer class="final ancho">
   <div class="autor"><img src="../../portada/autor.webp" width="40" height="40" loading="lazy" alt=""><span>MrSecret<small>Secret Studios</small></span></div>
-  <nav aria-label="More information"><a href="../../en/privacy/">Privacy</a><a href="../../en/terms/">Terms</a><a href="../../en/licences/">Licences</a><a href="https://github.com/MrSecret-Official/SecretOS">GitHub</a><a href="mailto:mrsecret_official@protonmail.com">mrsecret_official@protonmail.com</a></nav>
+  <nav aria-label="More information"><a href="../../en/privacy/">Privacy</a><a href="../../en/terms/">Terms</a><a href="../../en/licences/">Licences</a><a href="../../en/disclaimer/">Disclaimer</a><a href="https://github.com/MrSecret-Official/SecretOS">GitHub</a><a href="mailto:mrsecret_official@protonmail.com">mrsecret_official@protonmail.com</a></nav>
   <p class="pie">This website uses no cookies or analytics and loads nothing from other servers. GitHub hosts it and logs visits for security. SecretOS is not affiliated with Arch Linux or KDE. © 2026 Secret Studios.</p>
 </footer>
 </body>

@@ -4,6 +4,7 @@
 {
   const r = document.documentElement;
   r.dataset.js = "";
+  r.dataset.cristal = "si";
   r.dataset.modo = matchMedia("(prefers-color-scheme: light)").matches ? "claro" : "oscuro";
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches) r.classList.add("apagada");
 }

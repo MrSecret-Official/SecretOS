@@ -26,6 +26,7 @@
 <link rel="preload" href="../fuentes/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../estilo.css">
 <link rel="stylesheet" href="../portada/portada.css">
+<link rel="stylesheet" href="../portada/paletas.css">
 <script src="../portada/antes.js"></script>
 <script src="../portada/portada.js" defer></script>
 </head>
@@ -34,10 +35,10 @@
 
 <header class="cabecera ancho">
   <a class="marca" href="#contenido"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M21.561 6.56A11 11 0 0 0 1.167 13.91Q1.265 14.4 1.765 14.423L13.137 14.9A2.4 2.4 0 1 1 13.137 16.5L2.702 16.977Q2.202 17 2.439 17.44A11 11 0 0 0 22.833 10.09Q22.735 9.6 22.235 9.577L10.863 9.1A2.4 2.4 0 1 1 10.863 7.5L21.298 7.023Q21.798 7 21.561 6.56Z"/></svg>SecretOS</a>
-  <nav aria-label="Sections"><a href="#aplicaciones">Apps</a><a href="#volver">Going back</a><a href="#windows">From Windows</a><a href="#protecciones">Privacy</a><a href="#consumo">Footprint</a><a href="#graficas">Graphics</a><a href="#instalar">Installing</a></nav>
+  <nav aria-label="Sections"><a href="#aplicaciones">Apps</a><a href="#volver">Going back</a><a href="#windows">From Windows</a><a href="#protecciones">Privacy</a><a href="#consumo">Footprint</a><a href="#graficas">Drivers</a><a href="#instalar">Installing</a></nav>
   <a class=idioma href="../" hreflang="es" lang="es">Español</a>
   <a class="boton menor" href="#descargar">Download</a>
-  <details class="menu"><summary>Menu</summary><div><a href="#aplicaciones">Apps</a><a href="#volver">Going back</a><a href="#windows">From Windows</a><a href="#protecciones">Privacy</a><a href="#consumo">Footprint</a><a href="#graficas">Graphics</a><a href="#instalar">Installing</a><a href="../" hreflang="es" lang="es">Español</a></div></details>
+  <details class="menu"><summary>Menu</summary><div><a href="#aplicaciones">Apps</a><a href="#volver">Going back</a><a href="#windows">From Windows</a><a href="#protecciones">Privacy</a><a href="#consumo">Footprint</a><a href="#graficas">Drivers</a><a href="#instalar">Installing</a><a href="../" hreflang="es" lang="es">Español</a></div></details>
 </header>
 
 <main id="contenido" tabindex="-1">
@@ -47,7 +48,7 @@
       <div>
         <p>SecretOS is free and built on Arch Linux and KDE Plasma. It comes with its own apps and installs without internet.</p>
         <a class="boton" href="#descargar">Download SecretOS</a>
-        <p class="dato">Version 2026.12.24, 5.2 GB. For 64-bit PCs with UEFI.</p>
+        <p class="dato">Version 2026.12.26-3, 5.1 GB. For 64-bit PCs with UEFI.</p>
       </div>
     </div>
   </section>
@@ -108,28 +109,74 @@
 
       <section class="v v-centro primera" id="v-centro" aria-label="Center" tabindex="-1">
         <div class="cab"><span>Center</span><div class="botones"><button type="button" class="minimizar" aria-label="Minimize: Center"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9"/></svg></i></button><button type="button" class="agrandar" aria-label="Maximize or restore: Center"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5h9v9h-9z"/></svg></i></button><button type="button" class="cerrar" aria-label="Close: Center"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></i></button></div></div>
-        <div class="centro">
-          <h3>Appearance</h3>
-          <p>Whatever you choose here changes this page too.</p>
-          <fieldset class="ajuste"><legend>Mode</legend>
-            <div class="segmentos">
-              <label><input type="radio" name="modo" value="oscuro" checked><span data-t="Dark">Dark</span></label>
-              <label><input type="radio" name="modo" value="claro"><span data-t="Light">Light</span></label>
-            </div></fieldset>
-          <fieldset class="ajuste"><legend>Accent color: <span id="n-enfasis">No color</span></legend>
-            <div class="muestras"><label title="No color"><input type="radio" name="enfasis" value="" aria-label="No color" checked><span></span></label><label title="Blue"><input type="radio" name="enfasis" value="#2f6fde" aria-label="Blue"><span></span></label><label title="Teal"><input type="radio" name="enfasis" value="#0f8a8d" aria-label="Teal"><span></span></label><label title="Green"><input type="radio" name="enfasis" value="#3d8b4f" aria-label="Green"><span></span></label><label title="Yellow"><input type="radio" name="enfasis" value="#c99a1e" aria-label="Yellow"><span></span></label><label title="Orange"><input type="radio" name="enfasis" value="#d9722b" aria-label="Orange"><span></span></label><label title="Red"><input type="radio" name="enfasis" value="#d64545" aria-label="Red"><span></span></label><label title="Pink"><input type="radio" name="enfasis" value="#cf5289" aria-label="Pink"><span></span></label><label title="Violet"><input type="radio" name="enfasis" value="#7b5bd6" aria-label="Violet"><span></span></label><label title="Blue gray"><input type="radio" name="enfasis" value="#5f7488" aria-label="Blue gray"><span></span></label></div></fieldset>
-          <fieldset class="ajuste"><legend>Bar</legend>
-            <div class="segmentos">
-              <label><input type="radio" name="barra" value="alargada" checked><span data-t="Full width">Full width</span></label>
-              <label><input type="radio" name="barra" value="capsulas"><span data-t="Capsules">Capsules</span></label>
-              <label><input type="radio" name="barra" value="unificada"><span data-t="Unified">Unified</span></label>
-            </div></fieldset>
-          <fieldset class="ajuste"><legend>Window buttons</legend>
-            <div class="segmentos">
-              <label><input type="radio" name="botones" value="windows" checked><span data-t="Windows">Windows</span></label>
-              <label><input type="radio" name="botones" value="linux"><span data-t="Linux">Linux</span></label>
-              <label><input type="radio" name="botones" value="mac"><span data-t="Mac">Mac</span></label>
-            </div></fieldset>
+        <div class="dos">
+          <div class="lateral" role="group" aria-label="Center pages">
+            <button type="button" data-pagina="personalizar" aria-current="true">Personalize</button>
+            <button type="button" data-pagina="controladores">Drivers</button>
+          </div>
+          <div class="centro" id="g-personalizar">
+            <h3>Personalize</h3>
+            <p>The colors you choose here change this page too.</p>
+            <fieldset class="ajuste"><legend>Mode</legend>
+              <div class="segmentos">
+                <label><input type="radio" name="modo" value="oscuro" checked><span data-t="Dark">Dark</span></label>
+                <label><input type="radio" name="modo" value="claro"><span data-t="Light">Light</span></label>
+              </div></fieldset>
+            <fieldset class="ajuste"><legend>Palette</legend>
+              <div class="paletas"><label><input type="radio" name="paleta" value="" checked><span data-paleta="ninguna"><i></i><i></i><i></i></span><small>Monochrome</small></label><label><input type="radio" name="paleta" value="catppuccin"><span data-paleta="catppuccin"><i></i><i></i><i></i></span><small>Catppuccin</small></label><label><input type="radio" name="paleta" value="gruvbox"><span data-paleta="gruvbox"><i></i><i></i><i></i></span><small>Gruvbox</small></label><label><input type="radio" name="paleta" value="rosepine"><span data-paleta="rosepine"><i></i><i></i><i></i></span><small>Rosé Pine</small></label><label><input type="radio" name="paleta" value="nord"><span data-paleta="nord"><i></i><i></i><i></i></span><small>Nord</small></label><label><input type="radio" name="paleta" value="tokyonight"><span data-paleta="tokyonight"><i></i><i></i><i></i></span><small>Tokyo Night</small></label></div></fieldset>
+            <fieldset class="ajuste"><legend>Accent color: <span id="n-enfasis">Monochrome</span></legend>
+              <div class="muestras"><label title="Monochrome"><input type="radio" name="enfasis" value="" aria-label="Monochrome" checked><span></span></label><label title="Blue"><input type="radio" name="enfasis" value="#2f6fde" aria-label="Blue"><span></span></label><label title="Teal"><input type="radio" name="enfasis" value="#0f8a8d" aria-label="Teal"><span></span></label><label title="Green"><input type="radio" name="enfasis" value="#3d8b4f" aria-label="Green"><span></span></label><label title="Mustard"><input type="radio" name="enfasis" value="#c99a1e" aria-label="Mustard"><span></span></label><label title="Orange"><input type="radio" name="enfasis" value="#d9722b" aria-label="Orange"><span></span></label><label title="Red"><input type="radio" name="enfasis" value="#d64545" aria-label="Red"><span></span></label><label title="Pink"><input type="radio" name="enfasis" value="#cf5289" aria-label="Pink"><span></span></label><label title="Violet"><input type="radio" name="enfasis" value="#7b5bd6" aria-label="Violet"><span></span></label><label title="Slate"><input type="radio" name="enfasis" value="#5f7488" aria-label="Slate"><span></span></label></div></fieldset>
+            <fieldset class="ajuste"><legend>Glass effect</legend>
+              <div class="segmentos cinco">
+                <label><input type="radio" name="cristal" value="si" checked><span data-t="Translucent">Translucent</span></label>
+                <label><input type="radio" name="cristal" value="acrilico"><span data-t="Acrylic">Acrylic</span></label>
+                <label><input type="radio" name="cristal" value="mica"><span data-t="Mica">Mica</span></label>
+                <label><input type="radio" name="cristal" value="liquido"><span data-t="Liquid">Liquid</span></label>
+                <label><input type="radio" name="cristal" value="no"><span data-t="Opaque">Opaque</span></label>
+              </div></fieldset>
+            <fieldset class="ajuste"><legend>Wallpaper</legend>
+              <div class="fondos"><label title="Default"><input type="radio" name="fondo" value="" aria-label="Default" checked><span class="serie"></span></label><label title="North coast"><input type="radio" name="fondo" value="costa" aria-label="North coast"><img src="../portada/fotos/costa.webp" width="900" height="600" loading="lazy" alt=""></label><label title="Dunes at dawn"><input type="radio" name="fondo" value="dunas" aria-label="Dunes at dawn"><img src="../portada/fotos/dunas.webp" width="900" height="600" loading="lazy" alt=""></label><label title="Horizon"><input type="radio" name="fondo" value="horizonte" aria-label="Horizon"><img src="../portada/fotos/horizonte.webp" width="900" height="600" loading="lazy" alt=""></label><label title="Moon over the valley"><input type="radio" name="fondo" value="luna" aria-label="Moon over the valley"><img src="../portada/fotos/luna.webp" width="900" height="600" loading="lazy" alt=""></label><label title="Midnight"><input type="radio" name="fondo" value="medianoche" aria-label="Midnight"><img src="../portada/fotos/medianoche.webp" width="900" height="600" loading="lazy" alt=""></label><label title="Misty ridge"><input type="radio" name="fondo" value="sierra" aria-label="Misty ridge"><img src="../portada/fotos/sierra.webp" width="900" height="600" loading="lazy" alt=""></label></div></fieldset>
+            <fieldset class="ajuste"><legend>Bar</legend>
+              <div class="segmentos">
+                <label><input type="radio" name="barra" value="alargada" checked><span data-t="Full width">Full width</span></label>
+                <label><input type="radio" name="barra" value="capsulas"><span data-t="Capsules">Capsules</span></label>
+                <label><input type="radio" name="barra" value="unificada"><span data-t="Unified">Unified</span></label>
+              </div></fieldset>
+            <fieldset class="ajuste"><legend>Window buttons</legend>
+              <div class="segmentos">
+                <label><input type="radio" name="botones" value="windows" checked><span data-t="Windows">Windows</span></label>
+                <label><input type="radio" name="botones" value="linux"><span data-t="Linux">Linux</span></label>
+                <label><input type="radio" name="botones" value="mac"><span data-t="Mac">Mac</span></label>
+              </div></fieldset>
+          </div>
+          <div class="centro" id="g-controladores" hidden>
+            <h3>Drivers</h3>
+            <p>This computer is made up: a laptop with two graphics cards.</p>
+            <div class="grupo-filas">
+              <div class="fila"><div role="status"><strong id="d-estado"></strong><small id="d-detalle"></small></div>
+                <div class="acciones" id="d-acciones" hidden><button type="button" class="secundario" id="d-deshacer">Undo</button><button type="button" class="secundario principal" id="d-reiniciar">Restart</button></div></div>
+            </div>
+            <fieldset class="ajuste"><legend>NVIDIA graphics</legend>
+              <div class="segmentos">
+                <label><input type="radio" name="controlador" value="oficial" checked><span data-t="NVIDIA">NVIDIA</span></label>
+                <label><input type="radio" name="controlador" value="libre"><span data-t="Open source">Open source</span></label>
+              </div>
+              <p class="nota" id="d-nota"></p></fieldset>
+            <div class="grupo-filas">
+              <div class="fila"><div><strong>BIOS and firmware</strong><small id="d-bios" role="status">It asks the manufacturers and installs nothing.</small></div>
+                <button type="button" class="secundario" id="d-buscar">Look</button></div>
+              <details class="fila"><summary>Devices that work<span>7</span></summary>
+                <dl>
+                  <div><dt>Integrated graphics</dt><dd>amdgpu</dd></div>
+                  <div><dt>Wi-Fi</dt><dd>mt7921e</dd></div>
+                  <div><dt>Bluetooth</dt><dd>btusb</dd></div>
+                  <div><dt>Wired network</dt><dd>r8169</dd></div>
+                  <div><dt>Sound</dt><dd>snd_hda_intel</dd></div>
+                  <div><dt>Camera</dt><dd>uvcvideo</dd></div>
+                  <div><dt>Disk</dt><dd>nvme</dd></div>
+                </dl></details>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -336,6 +383,15 @@
           <li class="n3"><strong>Screen</strong><span data-e="Shows the result" data-j="Shows the result">Shows the result</span></li>
         </ol>
       </div>
+      <div class="cuidado">
+        <h3>Change drivers without losing your screen</h3>
+        <dl>
+          <div><dt>One trial startup</dt><dd>Moving from NVIDIA’s driver to the open source one, or back, saves a restore point first. If the computer doesn’t reach the desktop, the next startup brings the old driver back by itself.</dd></div>
+          <div><dt>The version that worked for you</dt><dd>If an NVIDIA update gives you trouble, you go back to the previous one and stay there until a newer one comes out.</dd></div>
+          <div><dt>What is failing and how to fix it</dt><dd>The Center checks every device. It tells you if a manufacturer file is missing, if the device is off or if Linux doesn’t recognize it yet, and shows a button when there is a fix.</dd></div>
+          <div><dt>BIOS and firmware</dt><dd>It asks the manufacturers when you press Look. If there is something new, you decide whether to install it.</dd></div>
+        </dl>
+      </div>
       <p class="pie">This version was tested in virtual machines, which can’t see the real graphics card. It still has to be checked on computers with each of these brands.</p>
     </div>
   </section>
@@ -354,6 +410,27 @@
       <p>All of them with the mouse, no commands. Wi-Fi is optional: anything that needs downloading arrives once you connect.</p>
     </div>
     <ol tabindex="0" aria-label="Installer steps"><li><div class="recorte"><img src="../portada/en/paso-idioma.webp" width="1440" height="900" loading="lazy" alt=""></div><h3>Language, keyboard and time</h3><p>Six languages. Change it and the installer changes right away.</p></li><li><div class="recorte"><img src="../portada/en/paso-privacidad.webp" width="1440" height="900" loading="lazy" alt=""></div><h3>Privacy</h3><p>A ready-made profile, or the eight options one by one.</p></li><li><div class="recorte"><img src="../portada/en/paso-navegador.webp" width="1440" height="900" loading="lazy" alt=""></div><h3>Browser</h3><p>Eight, in alphabetical order, with none preselected.</p></li><li><div class="recorte"><img src="../portada/en/paso-apps.webp" width="1440" height="900" loading="lazy" alt=""></div><h3>Apps</h3><p>Four come selected. Clear the ones you don’t want.</p></li><li><div class="recorte"><img src="../portada/en/paso-disco.webp" width="1440" height="900" loading="lazy" alt=""></div><h3>Disk</h3><p>Choose where it goes and whether to encrypt it.</p></li></ol>
+  </section>
+
+  <section class="limites ancho" id="novedades" aria-labelledby="t-novedades">
+    <h2 id="t-novedades">New in 2026.12.26-3</h2>
+    <dl>
+<div><dt>AI Assistant, with four modes</dt><dd>Ask, write, computer and code. Each one says what it sees and what it can change, and it stays off until you turn it on.</dd></div>
+<div><dt>Heat and power in Monitor</dt><dd>Which part is hottest, which program is heating it and how much power the computer draws, with the last five minutes in a chart.</dd></div>
+<div><dt>Colors for the whole desktop</dt><dd>Pick Catppuccin, Gruvbox, Rosé Pine, Nord or Tokyo Night and windows, bar, menus and terminal change together, in light and dark.</dd></div>
+<div><dt>Glass the way you like it</dt><dd>Translucent, acrylic, mica or liquid, the same in the bar, the menus and the widgets. Opaque too, if you’d rather use less power.</dd></div>
+<div><dt>Every icon to match</dt><dd>Dark, tinted with the color you pick, or glass. It changes the icon of every app, including the ones you install later.</dd></div>
+<div><dt>Full power when it matters</dt><dd>Performance uses everything the manufacturer allows, the laptop’s mode key also changes SecretOS, and under heavy work the system steps up by itself and goes back when it ends.</dd></div>
+<div><dt>BitChord in the Store</dt><dd>The free software client for YouTube Music, with lyrics, karaoke and downloads. It installs from its authors’ GitHub and updates from the Store.</dd></div>
+<div><dt>Right-click the bar</dt><dd>Open Monitor or the bar settings, the way Windows does. And clicking an icon brings up the window you already had open.</dd></div>
+<div><dt>Settings that are easier to read</dt><dd>The Center grows with its window and your screen, with larger text and less empty margin.</dd></div>
+<div><dt>Drivers on one page</dt><dd>The Center says which device is failing and how to fix it. A change of NVIDIA driver is tried for one startup and undone if it goes wrong.</dd></div>
+<div><dt>Save your desktop</dt><dd>Save several looks by name, switch between them and take them to another computer in a file.</dd></div>
+<div><dt>A Store that’s easier to use</dt><dd>Hand-picked highlights, categories always in view and downloads with network and disk speed. It also removes what the installer added.</dd></div>
+<div><dt>Your disks, in Files and in Disks</dt><dd>Files gathers them under “This computer”, with the free space on each one. Disks shows their condition, remaining life, temperature and hours of use.</dd></div>
+<div><dt>Signing in without a jump</dt><dd>After your password, three small dots wait over your wallpaper until the desktop appears, with no loading screen in between.</dd></div>
+<div><dt>Every window goes to its icon</dt><dd>When you minimize or show the desktop, windows tuck into their icon in the bar or the dock, which gives a little as they arrive.</dd></div>
+    </dl>
   </section>
 
   <section class="limites ancho" aria-labelledby="t-limites">
@@ -379,13 +456,13 @@
       <ol class="guia">
         <li><h3>Get the three parts</h3>
           <div><p>GitHub doesn’t take files this big, so it is split. Save them in the same folder.</p>
-            <p class="enlaces"><a href="https://github.com/MrSecret-Official/SecretOS/releases/download/v2026.12.24/secretos.iso.part01">Part 1, 2 GB</a><a href="https://github.com/MrSecret-Official/SecretOS/releases/download/v2026.12.24/secretos.iso.part02">Part 2, 2 GB</a><a href="https://github.com/MrSecret-Official/SecretOS/releases/download/v2026.12.24/secretos.iso.part03">Part 3, 1.2 GB</a></p></div></li>
+            <p class="enlaces"><a href="https://github.com/MrSecret-Official/SecretOS/releases/download/v2026.12.26-3/secretos.iso.part01">Part 1, 2 GB</a><a href="https://github.com/MrSecret-Official/SecretOS/releases/download/v2026.12.26-3/secretos.iso.part02">Part 2, 2 GB</a><a href="https://github.com/MrSecret-Official/SecretOS/releases/download/v2026.12.26-3/secretos.iso.part03">Part 3, 1.1 GB</a></p></div></li>
         <li><h3>Join them</h3>
           <div>
             <p data-so="windows">Open Command Prompt in that folder and paste this:</p>
             <div class="orden" data-so="windows"><pre tabindex="0"><code>copy /b secretos.iso.part01 + secretos.iso.part02 + secretos.iso.part03 secretos.iso</code></pre><button type="button">Copy</button></div>
             <p data-so="linux">Open a terminal in that folder and paste this:</p>
-            <div class="orden" data-so="linux"><pre tabindex="0"><code>cat secretos.iso.part0? &gt; secretos.iso</code></pre><button type="button">Copy</button></div>
+            <div class="orden" data-so="linux"><pre tabindex="0"><code>cat secretos.iso.part?? &gt; secretos.iso</code></pre><button type="button">Copy</button></div>
           </div></li>
         <li><h3>Check that it arrived intact</h3>
           <div>
@@ -395,7 +472,7 @@
             <div class="orden" data-so="linux"><pre tabindex="0"><code>sha256sum secretos.iso</code></pre><button type="button">Copy</button></div>
             <p data-so="linux">On a Mac the command is <code>shasum -a 256 secretos.iso</code>.</p>
             <p>The result has to be this:</p>
-            <p class="suma"><code>4f8fcc3969062cc5f01ab0b8a6c8c1099b0705d208382cadea8fa33d746f931f</code></p>
+            <p class="suma"><code>d0d3fceb84e755285b530ed0be5fa9ff67844e16eb5a8023808992aaf3e494f1</code></p>
           </div></li>
         <li><h3>Write it to a USB drive</h3>
           <div><p>With <a href="https://rufus.ie/">Rufus</a>, choose “DD Image” mode when it asks. <a href="https://etcher.balena.io/">balenaEtcher</a> works too. Everything on the USB drive is erased.</p></div></li>
@@ -408,7 +485,7 @@
 
 <footer class="final ancho">
   <div class="autor"><img src="../portada/autor.webp" width="40" height="40" loading="lazy" alt=""><span>MrSecret<small>Secret Studios</small></span></div>
-  <nav aria-label="More information"><a href="../en/privacy/">Privacy</a><a href="../en/terms/">Terms</a><a href="../en/licences/">Licences</a><a href="https://github.com/MrSecret-Official/SecretOS">GitHub</a><a href="mailto:mrsecret_official@protonmail.com">mrsecret_official@protonmail.com</a></nav>
+  <nav aria-label="More information"><a href="../en/privacy/">Privacy</a><a href="../en/terms/">Terms</a><a href="../en/licences/">Licences</a><a href="../en/disclaimer/">Disclaimer</a><a href="https://github.com/MrSecret-Official/SecretOS">GitHub</a><a href="mailto:mrsecret_official@protonmail.com">mrsecret_official@protonmail.com</a></nav>
   <p class="pie">This website uses no cookies or analytics and loads nothing from other servers. GitHub hosts it and logs visits for security. SecretOS is not affiliated with Arch Linux or KDE. © 2026 Secret Studios.</p>
 </footer>
 </body>

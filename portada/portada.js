@@ -20,6 +20,12 @@ const T = EN ? {
     "The system is up to date. You have three points to go back to.",
   ],
   error: "Can’t be done",
+  sinColor: "Monochrome", dePaleta: "From the palette",
+  bien: ["Everything works", "Devices checked: 7. There is nothing you need to do."],
+  prueba: ["Restart to use the new driver", "If the computer doesn’t reach the desktop, the next startup goes back to the current one on its own."],
+  oficial: "Full performance, with DLSS and CUDA. It has to be prepared for each new kernel, and SecretOS does that on its own.",
+  libre: "Comes with Linux and needs no preparation. It is slower in games, uses more battery and has no DLSS or CUDA.",
+  buscando: "Asking the manufacturers…", nadaNuevo: "There is nothing new for this computer.",
 } : {
   saludo: ["Buenas noches", "Buenos días", "Buenas tardes", "Buenas noches"],
   notas: ["Pan\nTomates\nCafé\nBombilla para el pasillo", "Salir el sábado, antes de las ocho.\nParar en la costa si no llueve.\nPedirle a Marta el mapa bueno."],
@@ -33,6 +39,12 @@ const T = EN ? {
     "El sistema está al día. Tienes tres puntos a los que volver.",
   ],
   error: "No se puede",
+  sinColor: "Monocromo", dePaleta: "El de la paleta",
+  bien: ["Todo funciona", "Aparatos revisados: 7. No tienes que hacer nada."],
+  prueba: ["Reinicia para usar el controlador nuevo", "Si el equipo no llega al escritorio, el siguiente arranque vuelve solo al de ahora."],
+  oficial: "Da todo el rendimiento, con DLSS y CUDA. Hay que prepararlo para cada núcleo nuevo, y SecretOS lo hace solo.",
+  libre: "Viene con Linux y no hay que prepararlo. Rinde menos en juegos, gasta más batería y no tiene DLSS ni CUDA.",
+  buscando: "Preguntando a los fabricantes…", nadaNuevo: "No hay nada nuevo para este equipo.",
 };
 const quieto = matchMedia("(prefers-reduced-motion: reduce)");
 const estrecho = matchMedia("(max-width: 760px)");
@@ -45,20 +57,45 @@ const luz = rgb => rgb.map(v => (v /= 255) <= .03928 ? v / 12.92 : ((v + .055) /
 const contraste = (a, b) => (Math.max(a, b) + .05) / (Math.min(a, b) + .05);
 function pintarEnfasis() {
   if (!enfasis) return ["--accent", "--on-accent"].forEach(p => raiz.style.removeProperty(p));
-  // Sobre el fondo del modo, un control necesita 3:1: el color se acerca al negro o al blanco hasta llegar.
-  const claro = raiz.dataset.modo === "claro", fondo = luz(claro ? [245, 245, 247] : [21, 21, 23]);
+  // Sobre los fondos del modo y de la paleta, un control necesita 3:1: el color se acerca al negro o al blanco hasta llegar.
+  const claro = raiz.dataset.modo === "claro";
+  const fondos = [document.body, document.querySelector(".descargar")].map(e => luz(getComputedStyle(e).backgroundColor.match(/\d+/g).slice(0, 3).map(Number)));
+  const fondo = claro ? Math.min(...fondos) : Math.max(...fondos);
   let c = canales(enfasis);
   while (contraste(luz(c), fondo) < 3.05) c = c.map(v => claro ? v * .96 : v + (255 - v) * .04);
   raiz.style.setProperty("--accent", `rgb(${c.map(Math.round).join(" ")})`);
   raiz.style.setProperty("--on-accent", contraste(luz(c), 1) >= 4.5 ? "#fff" : "#0a0a0b");
 }
 $$("[name=modo]").forEach(e => { e.checked = e.value === raiz.dataset.modo; e.addEventListener("change", () => { raiz.dataset.modo = e.value; pintarEnfasis(); }); });
-$$("[name=enfasis]").forEach(e => {
+// Sin énfasis propio manda el de la paleta, y así se llama.
+const muestras = $$("[name=enfasis]");
+function nombrarEnfasis() {
+  const suyo = raiz.dataset.paleta ? T.dePaleta : T.sinColor;
+  muestras[0].setAttribute("aria-label", suyo);
+  muestras[0].parentElement.title = suyo;
+  $("n-enfasis").textContent = muestras.find(e => e.checked).getAttribute("aria-label");
+}
+muestras.forEach(e => {
   if (e.value) e.nextElementSibling.style.background = e.value;
   e.checked = !e.value;
-  e.addEventListener("change", () => { enfasis = e.value; $("n-enfasis").textContent = e.ariaLabel || e.getAttribute("aria-label"); pintarEnfasis(); });
+  e.addEventListener("change", () => { enfasis = e.value; nombrarEnfasis(); pintarEnfasis(); });
 });
-for (const n of ["barra", "botones"]) $$(`[name=${n}]`).forEach((e, i) => {
+$$("[name=paleta]").forEach(e => {
+  e.checked = !e.value;
+  e.addEventListener("change", () => { if (e.value) raiz.dataset.paleta = e.value; else delete raiz.dataset.paleta; nombrarEnfasis(); pintarEnfasis(); });
+});
+$$("[name=fondo]").forEach(e => {
+  e.checked = !e.value;
+  e.addEventListener("change", () => { pantalla.style.backgroundImage = e.value ? `url("${new URL(e.value + ".webp", FOTOS)}")` : ""; tomarMica(e.nextElementSibling); });
+});
+// Mica es opaca y toma el color medio del fondo de pantalla.
+function tomarMica(img) {
+  if (!(img instanceof HTMLImageElement)) return pantalla.style.removeProperty("--medio");
+  const c = Object.assign(document.createElement("canvas"), { width: 1, height: 1 }).getContext("2d");
+  c.drawImage(img, 0, 0, 1, 1);
+  pantalla.style.setProperty("--medio", `rgb(${[...c.getImageData(0, 0, 1, 1).data].slice(0, 3).join(" ")})`);
+}
+for (const n of ["barra", "botones", "cristal"]) $$(`[name=${n}]`).forEach((e, i) => {
   e.checked = !i;
   e.addEventListener("change", () => { raiz.dataset[n] = e.value; $$(".v").forEach(encajar); });
 });
@@ -173,12 +210,44 @@ busca.addEventListener("keydown", e => { if (e.key === "Enter") opciones.find(li
 $$("[data-abre]").forEach(b => b.addEventListener("click", () => { verMenu(false); abrir(b.dataset.abre); }));
 document.addEventListener("keydown", e => { if (e.key === "Escape" && !menu.hidden) verMenu(false, true); });
 document.addEventListener("pointerdown", e => { if (!menu.hidden && !menu.contains(e.target) && !abreMenu.contains(e.target)) verMenu(false); });
-$("reiniciar").addEventListener("click", () => {
-  verMenu(false, true);
+function reiniciar() {
+  aplicarControlador();
   $$(".v").forEach(v => { v.hidden = v.id !== "v-centro"; v.dataset.guardada = v.style.left = v.style.top = ""; v.classList.remove("grande"); });
   repasar();
   if (!quieto.matches) arrancar();
+}
+$("reiniciar").addEventListener("click", () => { verMenu(false, true); reiniciar(); });
+
+/* Centro: dos páginas. En Controladores, el cambio se prueba al reiniciar, como en el sistema. */
+$$("[data-pagina]").forEach(b => b.addEventListener("click", () => {
+  for (const o of $$("[data-pagina]")) { o === b ? o.setAttribute("aria-current", "true") : o.removeAttribute("aria-current"); $("g-" + o.dataset.pagina).hidden = o !== b; }
+}));
+const controladores = $$("[name=controlador]");
+let puesto = "oficial";
+const elegido = () => controladores.find(e => e.checked).value;
+function contarControlador() {
+  const cambia = elegido() !== puesto;
+  [$("d-estado").textContent, $("d-detalle").textContent] = cambia ? T.prueba : T.bien;
+  $("d-nota").textContent = T[elegido()];
+  $("d-acciones").hidden = !cambia;
+}
+function aplicarControlador() { puesto = elegido(); contarControlador(); }
+controladores.forEach(e => { e.checked = e.value === puesto; e.addEventListener("change", contarControlador); });
+$("d-deshacer").addEventListener("click", () => {
+  const e = controladores.find(x => x.value === puesto);
+  e.checked = true;
+  contarControlador();
+  e.focus({ preventScroll: true });
 });
+$("d-reiniciar").addEventListener("click", () => { reiniciar(); ventana("centro").focus({ preventScroll: true }); });
+$("d-buscar").addEventListener("click", e => {
+  const b = e.currentTarget;
+  if (b.getAttribute("aria-disabled")) return;
+  b.setAttribute("aria-disabled", "true");
+  $("d-bios").textContent = T.buscando;
+  setTimeout(() => { $("d-bios").textContent = T.nadaNuevo; b.removeAttribute("aria-disabled"); }, 1400);
+});
+contarControlador();
 
 /* Archivos, Fotos y Notas */
 $$("[data-carpeta]").forEach(b => b.addEventListener("click", () => {

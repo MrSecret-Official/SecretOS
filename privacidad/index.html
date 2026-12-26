@@ -31,10 +31,10 @@
 
 <header class="cabecera ancho">
   <a class="marca" href="../"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M21.561 6.56A11 11 0 0 0 1.167 13.91Q1.265 14.4 1.765 14.423L13.137 14.9A2.4 2.4 0 1 1 13.137 16.5L2.702 16.977Q2.202 17 2.439 17.44A11 11 0 0 0 22.833 10.09Q22.735 9.6 22.235 9.577L10.863 9.1A2.4 2.4 0 1 1 10.863 7.5L21.298 7.023Q21.798 7 21.561 6.56Z"/></svg>SecretOS</a>
-  <nav aria-label="Documentos"><a href="../privacidad/" aria-current=page>Privacidad</a><a href="../terminos/">Términos</a><a href="../licencias/">Licencias</a></nav>
+  <nav aria-label="Documentos"><a href="../privacidad/" aria-current=page>Privacidad</a><a href="../terminos/">Términos</a><a href="../licencias/">Licencias</a><a href="../responsabilidad/">Responsabilidad</a></nav>
   <a class=idioma href="../en/privacy/" hreflang="en" lang="en">English</a>
   <a class="boton menor" href="../#descargar">Descargar</a>
-  <details class="menu"><summary>Menú</summary><div><a href="../privacidad/" aria-current=page>Privacidad</a><a href="../terminos/">Términos</a><a href="../licencias/">Licencias</a><a href="../en/privacy/" hreflang="en" lang="en">English</a></div></details>
+  <details class="menu"><summary>Menú</summary><div><a href="../privacidad/" aria-current=page>Privacidad</a><a href="../terminos/">Términos</a><a href="../licencias/">Licencias</a><a href="../responsabilidad/">Responsabilidad</a><a href="../en/privacy/" hreflang="en" lang="en">English</a></div></details>
 </header>
 
 <main id="contenido" tabindex="-1">
@@ -42,7 +42,7 @@
 <header class="ancho"><div>
 <h1>Privacidad</h1>
 <p class="entradilla">Secret Studios no recibe nada de tu equipo. SecretOS sí se conecta a otros para actualizarse o darte el tiempo, y aquí están todos: qué ven y cómo se apagan.</p>
-</div><dl class="meta"><div><dt>Versión</dt><dd>1.0</dd></div><div><dt>Vigente desde</dt><dd>24 de diciembre de 2026</dd></div><div><dt>Se aplica a</dt><dd>SecretOS 2026.12.24 y esta web</dd></div></dl></header>
+</div><dl class="meta"><div><dt>Versión</dt><dd>1.1</dd></div><div><dt>Vigente desde</dt><dd>26 de diciembre de 2026</dd></div><div><dt>Se aplica a</dt><dd>SecretOS 2026.12.26-3 y esta web</dd></div></dl></header>
 <section class="esencial" aria-labelledby="t-esencial"><div class="ancho"><h2 id="t-esencial">Lo esencial</h2><ol>
 <li><strong>No recogemos datos</strong>No hay telemetría, informes de errores, cuentas ni identificadores. Tampoco tenemos servidores que pudieran recibirlos.</li>
 <li><strong>Hay conexiones automáticas</strong>Van a Arch Linux, GitHub, Flathub, Open-Meteo y otros. Como en cualquier web, quien responde ve tu dirección IP.</li>
@@ -89,12 +89,13 @@
 <section id="eliges" aria-labelledby="t-eliges">
 <h2 id="t-eliges">Conexiones que haces tú</h2>
 <ul>
-<li><strong>Tienda.</strong> Flathub recibe lo que buscas y tu idioma.</li>
+<li><strong>Tienda.</strong> Flathub recibe lo que buscas y tu idioma. Si abres o tienes instalada una aplicación que se publica en GitHub, como BitChord, la Tienda pregunta allí por su última versión.</li>
 <li><strong>Cambiar la ciudad del tiempo.</strong> Open-Meteo recibe el nombre que escribes.</li>
 <li><strong>Calendarios suscritos.</strong> El servidor de cada calendario ve cuándo lo consultas. Con Calendario abierto se consultan solos, como mucho una vez por hora.</li>
 <li><strong>Programas de Windows.</strong> La primera vez que abres un .exe se descargan umu y Proton. Después, el programa se conecta a donde quiera, como en Windows.</li>
 <li><strong>Juegos con anticheat.</strong> El modo descarga su núcleo de CachyOS y, si los pides, el lanzador de Epic y GeForce NOW. El juego habla con Epic, y Easy Anti-Cheat examina el sistema mientras juegas.</li>
 <li><strong>Conexiones públicas.</strong> Este modo usa durante un máximo de 12 horas el DNS de la red a la que te conectas, para que salga su página de acceso.</li>
+<li><strong>Controladores.</strong> Al pulsar Buscar, se pide la lista al catálogo de firmware de Linux (LVFS, fwupd.org), que recibe tu versión de Linux y tu idioma. Tus aparatos se comparan en tu equipo. Volver a una versión anterior de NVIDIA la descarga del archivo de Arch Linux.</li>
 <li><strong>Fondos animados.</strong> Un fondo que sea una página web se conecta a esa página.</li>
 </ul>
 </section>
@@ -102,10 +103,11 @@
 <h2 id="t-asistente">AI Assistant</h2>
 <p>Está apagado de serie y no se instala nada hasta que lo activas. Al hacerlo eliges con quién hablar:</p>
 <ul>
-<li><strong>Claude, ChatGPT o Gemini.</strong> Tus mensajes y los archivos que le des van a Anthropic, OpenAI o Google, con tu cuenta y su política de privacidad.</li>
+<li><strong>Claude, ChatGPT o Gemini.</strong> Tus mensajes y los archivos que lea van a Anthropic, OpenAI o Google, con tu cuenta y su política de privacidad.</li>
 <li><strong>Un modelo en tu equipo.</strong> Se descarga del registro de Ollama. La conversación no sale de tu ordenador.</li>
 <li><strong>Otro servidor.</strong> Tus mensajes van a la dirección que pongas.</li>
 </ul>
+<p>Trabaja en un espacio cerrado: solo ve la carpeta «AI Assistant» de tus documentos y la que compartas con él. Si pide un diagnóstico, se quitan antes tu nombre, tus carpetas, tus redes y tus direcciones.</p>
 <p>Si usas una clave de acceso, se guarda sin cifrar en tu carpeta personal, en un archivo que solo puede leer tu usuario.</p>
 </section>
 <section id="aplicaciones" aria-labelledby="t-aplicaciones">
@@ -155,7 +157,7 @@
 <section id="cambios" aria-labelledby="t-cambios">
 <h2 id="t-cambios">Cambios en esta política</h2>
 <p>Si cambia algo importante, lo publicaremos aquí antes de que se aplique, con versión y fecha nuevas. Si una traducción dice otra cosa, vale el texto en español.</p>
-<dl><div><dt>Versión 1.0, del 24 de diciembre de 2026</dt><dd>La primera.</dd></div></dl>
+<dl><div><dt>Versión 1.1, 26 de diciembre de 2026</dt><dd>La página Controladores busca versiones de la BIOS y del firmware y puede recuperar una versión anterior del controlador de NVIDIA.</dd></div><div><dt>Versión 1.0, del 24 de diciembre de 2026</dt><dd>La primera.</dd></div></dl>
 </section>
 </div>
 </div>
@@ -164,7 +166,7 @@
 
 <footer class="final ancho">
   <div class="autor"><img src="../portada/autor.webp" width="40" height="40" loading="lazy" alt=""><span>MrSecret<small>Secret Studios</small></span></div>
-  <nav aria-label="Más información"><a href="../privacidad/">Privacidad</a><a href="../terminos/">Términos</a><a href="../licencias/">Licencias</a><a href="https://github.com/MrSecret-Official/SecretOS">GitHub</a><a href="mailto:mrsecret_official@protonmail.com">mrsecret_official@protonmail.com</a></nav>
+  <nav aria-label="Más información"><a href="../privacidad/">Privacidad</a><a href="../terminos/">Términos</a><a href="../licencias/">Licencias</a><a href="../responsabilidad/">Responsabilidad</a><a href="https://github.com/MrSecret-Official/SecretOS">GitHub</a><a href="mailto:mrsecret_official@protonmail.com">mrsecret_official@protonmail.com</a></nav>
   <p class="pie">Esta web no usa cookies ni analítica y no carga nada de otros servidores. La aloja GitHub, que registra las visitas por seguridad. SecretOS no está afiliado a Arch Linux ni a KDE. © 2026 Secret Studios.</p>
 </footer>
 </body>
